@@ -1165,6 +1165,10 @@
 | 2026/11/26 |       hxxps://net[.]deepseekds[.]com[.]cn       |   **仿冒 DeepSeek、传播病毒**   |  同 1151，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1154 |
 | 2026/11/27 |          hxxps://daziijinshan-gq[.]com          |  **仿冒金山打字通、传播病毒**   |              hxxps://www[.]ru4w1dq[.]com/dsluc               |                            无                            | 1155 |
 | 2026/11/27 |       hxxps://jinshandaazitong[.]com[.]cn       |  **仿冒金山打字通、传播病毒**   | hxxps://pub-a224f807124742f6bd3e49da8fe762a5[.]r2[.]dev/typeeasy[.]22063[.]12012[.]0[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076910) | 1156 |
+| 2026/11/27 |           hxxps://jinsdzt[.]com[.]cn            |  **仿冒金山打字通、传播病毒**   |                           同 1156                            |                            无                            | 1157 |
+| 2026/11/27 |       hxxps://jinshandazitong[.]com[.]cn        |  **仿冒金山打字通、传播病毒**   |                           同 1156                            |                            无                            | 1158 |
+| 2026/11/27 |         hxxps://pc-ijinshan[.]com[.]cn          |  **仿冒金山打字通、传播病毒**   |  hxxps://amcchina[.]com/download/win-Bundle%20x643014[.]zip  | [URLhaus Database](https://urlhaus.abuse.ch/url/4076912) | 1159 |
+| 2026/11/27 |            hxxps://pc-is[.]com[.]cn             |   **仿冒爱思助手、传播病毒**    | hxxps://bucketobs[.]oss-cn-hongkong[.]aliyuncs[.]com/i4Toolls_v9[.]12[.]012_Setuip_x64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076917) | 1160 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---

@@ -58,9 +58,9 @@
 
 ## 数据
 
-&emsp;&emsp;上次更新时间：2026 年 11 月 27 日 7:00 (GMT+8)
+&emsp;&emsp;上次更新时间：2026 年 11 月 30 日 5:00 (GMT+8)
 
-&emsp;&emsp;**截至 2026 年 11 月 27 日，本中心已打击计算机病毒 / 恶意软件 2,084 个、恶意网站 1,176 个，累计为潜在受害者规避经济损失约 8,857,000 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
+&emsp;&emsp;**截至 2026 年 11 月 30 日，本中心已打击计算机病毒 / 恶意软件 2,090 个、恶意网站 1,180 个，累计为潜在受害者规避经济损失约 8,882,500 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
 
 &emsp;&emsp;在对抗网络犯罪的崇高事业中，本中心仅承担了少量协调类工作。**恶意载荷从发现到清除，离不开国家有关部门、安全社区与研究员、杀毒软件厂商及威胁情报提供商的共同努力**。在此，谨向他们致以诚挚谢意。
 
@@ -80,12 +80,6 @@
 
 |    日期    |          文件名           |           检测           |                            SHA256                            |             Internal ID              |                          VirusTotal                          |                        MalwareBazaar                         | 编号 |
 | :--------: | :-----------------------: | :----------------------: | :----------------------------------------------------------: | :----------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :--: |
-| 2026/11/23 |      ToDesk_x64.exe       |   **银狐 (SilverFox)**   | ce53d6acb0a7c225070e67f365a6f59c8b711aa7784fb205cdb2229d1cb4d521 | 219631b3-d75e-428c-9a36-07312d29af3e | [VirusTotal](https://www.virustotal.com/gui/file/ce53d6acb0a7c225070e67f365a6f59c8b711aa7784fb205cdb2229d1cb4d521) (3) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/ce53d6acb0a7c225070e67f365a6f59c8b711aa7784fb205cdb2229d1cb4d521) | 2065 |
-| 2026/11/25 |  11.23lvcha vpnawfr.exe   |   **银狐 (SilverFox)**   | 9ab5bb118bc94276e37d1ba709f3acf453e9accb3dfae8d527a1fff2c3f9d094 | 55f29f4e-11c5-4ace-b17b-6387180b4dcd | [VirusTotal](https://www.virustotal.com/gui/file/9ab5bb118bc94276e37d1ba709f3acf453e9accb3dfae8d527a1fff2c3f9d094) (17) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/9ab5bb118bc94276e37d1ba709f3acf453e9accb3dfae8d527a1fff2c3f9d094) | 2066 |
-| 2026/11/25 |   deepsk_x64.in.01.exe    | **银狐 (SilverFox.PHL)** | 7fa72725265015721336e7fd302efbe4d56e2ae7df77dbd538fcb6beaebae5e0 | 34eee78f-21bb-4830-9427-7f00b810d596 | [VirusTotal](https://www.virustotal.com/gui/file/7fa72725265015721336e7fd302efbe4d56e2ae7df77dbd538fcb6beaebae5e0) (31) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/7fa72725265015721336e7fd302efbe4d56e2ae7df77dbd538fcb6beaebae5e0) | 2067 |
-| 2026/11/25 |   deepsk_x64.in.15.exe    | **银狐 (SilverFox.PHL)** | 7f273c55a3403bf35f0429c69f5c96d87d26e6002b9558859247d755f053c664 | 7cb6d254-57a4-4318-ac22-59712c63a1fe | [VirusTotal](https://www.virustotal.com/gui/file/7f273c55a3403bf35f0429c69f5c96d87d26e6002b9558859247d755f053c664) (39) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/7f273c55a3403bf35f0429c69f5c96d87d26e6002b9558859247d755f053c664) | 2068 |
-| 2026/11/25 |      卡密激活器.exe       |   **银狐 (SilverFox)**   | 83b2cc9d7d9f05e278a4cdc5629dcf6fdda4eb1c6f36e62ddc725c6bd1b7019a | 12d863bc-7d51-4a04-abcd-cc966b132160 | [VirusTotal](https://www.virustotal.com/gui/file/83b2cc9d7d9f05e278a4cdc5629dcf6fdda4eb1c6f36e62ddc725c6bd1b7019a) (8) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/83b2cc9d7d9f05e278a4cdc5629dcf6fdda4eb1c6f36e62ddc725c6bd1b7019a) | 2069 |
-| 2026/11/25 |   跨境王···群发软件.exe   |   **银狐 (SilverFox)**   | fe4054075a568a55beea3dfd1cf864beee4c27eabc2a30d6b022114317f08d31 | 02856e33-06db-44d1-9e38-2546f90b23d7 | [VirusTotal](https://www.virustotal.com/gui/file/fe4054075a568a55beea3dfd1cf864beee4c27eabc2a30d6b022114317f08d31) (11) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/fe4054075a568a55beea3dfd1cf864beee4c27eabc2a30d6b022114317f08d31) | 2070 |
 | 2026/11/25 |  物资采购清单···jpg.exe   |   **银狐 (SilverFox)**   | 2074b31068d496d9fcf67c6ba314ce764b4d40e5b9144d0b8fb94c2d8ffbb5db | 4e6131ec-5041-48f1-a3dd-f9566113b4ec | [VirusTotal](https://www.virustotal.com/gui/file/2074b31068d496d9fcf67c6ba314ce764b4d40e5b9144d0b8fb94c2d8ffbb5db) (9) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/2074b31068d496d9fcf67c6ba314ce764b4d40e5b9144d0b8fb94c2d8ffbb5db) | 2071 |
 | 2026/11/26 |          145.exe          |   **银狐 (SilverFox)**   | 06f272750f81540d8cb1808be0b79c4e963bb67ff035cb96ee4d1568fe70ace6 | de8a2bd5-8680-4c96-956f-7a061f40a3b6 | [VirusTotal](https://www.virustotal.com/gui/file/06f272750f81540d8cb1808be0b79c4e963bb67ff035cb96ee4d1568fe70ace6) (12) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/06f272750f81540d8cb1808be0b79c4e963bb67ff035cb96ee4d1568fe70ace6) | 2072 |
 | 2026/11/26 |       DeepSeek.msi        |   **银狐 (SilverFox)**   | 2662855765746153854429911ea4f23f827ffd5eb57f25a504acafadcd911430 | 390bc58e-44af-4160-a2c0-484bdadc4713 | [VirusTotal](https://www.virustotal.com/gui/file/2662855765746153854429911ea4f23f827ffd5eb57f25a504acafadcd911430) (7) |                              无                              | 2073 |
@@ -100,6 +94,12 @@
 | 2026/11/27 |   i4Tools···222527.exe    |   **银狐 (SilverFox)**   | 4ef7436bf860962e3f2d2b5549280aa4ab84416b77350148571e541699519fb2 | 2cf9b918-a820-4206-b919-a55bef3cc6f2 | [VirusTotal](https://www.virustotal.com/gui/file/4ef7436bf860962e3f2d2b5549280aa4ab84416b77350148571e541699519fb2) (27) |                              无                              | 2082 |
 | 2026/11/27 |   typeeasy.22063···.exe   | **银狐 (SilverFox.CML)** | 638f19ceac8f03c7593e286d3ba7e29af0d2e11ad35ce70a4a7ec78f40b71dfa | 39615497-692d-4de1-9b5d-de6bdd7ff42d | [VirusTotal](https://www.virustotal.com/gui/file/638f19ceac8f03c7593e286d3ba7e29af0d2e11ad35ce70a4a7ec78f40b71dfa) (17) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/638f19ceac8f03c7593e286d3ba7e29af0d2e11ad35ce70a4a7ec78f40b71dfa) | 2083 |
 | 2026/11/27 |  win-Bundle x643014.exe   |   **银狐 (SilverFox)**   | d8a1bf524932919e110d83ce8236009f9cc31157069d9da48ab573c195caf43a | eaaa7b1e-e62e-4b7a-88e6-f5d6c3d35e53 | [VirusTotal](https://www.virustotal.com/gui/file/d8a1bf524932919e110d83ce8236009f9cc31157069d9da48ab573c195caf43a) (5) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/d8a1bf524932919e110d83ce8236009f9cc31157069d9da48ab573c195caf43a) | 2084 |
+| 2026/11/30 | AJz_manrTg_vox163···.exe  |   **银狐 (SilverFox)**   | 231464e6d9c260d03905d62a457b34d8d4f81643c3dd3fdb4130cf283d4d7316 | 63a522ce-2b35-4266-80cc-168d69560e69 | [VirusTotal](https://www.virustotal.com/gui/file/231464e6d9c260d03905d62a457b34d8d4f81643c3dd3fdb4130cf283d4d7316) (1) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/231464e6d9c260d03905d62a457b34d8d4f81643c3dd3fdb4130cf283d4d7316) | 2085 |
+| 2026/11/30 |    dpinst_x64.inte.exe    | **银狐 (SilverFox.PHL)** | 0efeead96ee176fdd046da220d2a3a794cbe3b6fa19be80d0f951e5901d64057 | c38f79d2-35f0-4b33-bed2-af30eb04677f | [VirusTotal](https://www.virustotal.com/gui/file/0efeead96ee176fdd046da220d2a3a794cbe3b6fa19be80d0f951e5901d64057) (31) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/0efeead96ee176fdd046da220d2a3a794cbe3b6fa19be80d0f951e5901d64057) | 2086 |
+| 2026/11/30 |  heysocks-5.6.0setup.exe  |   **银狐 (SilverFox)**   | f8d037178b05386d3a4735d0f347acb2c4940c3351b828507bc8d7f50df959af | b2a91ba5-61f4-45a6-a811-63a4bceb7ae8 | [VirusTotal](https://www.virustotal.com/gui/file/f8d037178b05386d3a4735d0f347acb2c4940c3351b828507bc8d7f50df959af) (25) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/f8d037178b05386d3a4735d0f347acb2c4940c3351b828507bc8d7f50df959af) | 2087 |
+| 2026/11/30 |   sogou_shurufa_x64.exe   |   **银狐 (SilverFox)**   | 4cc368bdd587ce96d5bc488923fe2f54a65a40dfead2329352efd931548e3bb6 | 6bc50aa5-93d3-4687-b4b6-def8fde67140 | [VirusTotal](https://www.virustotal.com/gui/file/4cc368bdd587ce96d5bc488923fe2f54a65a40dfead2329352efd931548e3bb6) (5) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/4cc368bdd587ce96d5bc488923fe2f54a65a40dfead2329352efd931548e3bb6) | 2088 |
+| 2026/11/30 |   Zoogvpn_v8.0.9.8.exe    |   **银狐 (SilverFox)**   | 145b4f8673051f38bd20ca4a90c04c7ee4712d6e83fc7fa9d43d1c4a63be532b | e936873a-6c71-406e-8d1c-6b946714aaaf | [VirusTotal](https://www.virustotal.com/gui/file/145b4f8673051f38bd20ca4a90c04c7ee4712d6e83fc7fa9d43d1c4a63be532b) (14) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/145b4f8673051f38bd20ca4a90c04c7ee4712d6e83fc7fa9d43d1c4a63be532b) | 2089 |
+| 2026/11/30 |      独立僵尸端.exe       | **银狐 (SilverFox.ct)**  | d0819a2f720d5017dfc6a9f82aa4bbfb97cd7e8ec9eede38c1f9b4f39d3cf98e | 4dbfa17f-e2fc-41e5-9a4e-851255ee968e | [VirusTotal](https://www.virustotal.com/gui/file/d0819a2f720d5017dfc6a9f82aa4bbfb97cd7e8ec9eede38c1f9b4f39d3cf98e) (19) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/d0819a2f720d5017dfc6a9f82aa4bbfb97cd7e8ec9eede38c1f9b4f39d3cf98e) | 2090 |
 |   ——————   |       ————————————        |       ————————————       |             ———————————————————————————————————              |         ————————————————————         |                           ————————                           |                         ————————————                         | ———  |
 
 > [!NOTE]
@@ -114,29 +114,29 @@
 >
 > &emsp;为确保安全，网站地址将用 “hxxps://” 与 “[.]” 进行替换。**切勿尝试访问表格中列出的任何网址**。
 
-|    日期    |                URL                 |             类别             |                           有效载荷                           |                         URLhaus                          | 编号 |
-| :--------: | :--------------------------------: | :--------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :--: |
-| 2026/11/27 |     hxxps://jinsdzt[.]com[.]cn     | **仿冒金山打字通、传播病毒** |                           同 1156                            |                            无                            | 1157 |
-| 2026/11/27 | hxxps://jinshandazitong[.]com[.]cn | **仿冒金山打字通、传播病毒** |                           同 1156                            |                            无                            | 1158 |
-| 2026/11/27 |   hxxps://pc-ijinshan[.]com[.]cn   | **仿冒金山打字通、传播病毒** |  hxxps://amcchina[.]com/download/win-Bundle%20x643014[.]zip  | [URLhaus Database](https://urlhaus.abuse.ch/url/4076912) | 1159 |
-| 2026/11/27 |      hxxps://pc-is[.]com[.]cn      |  **仿冒爱思助手、传播病毒**  | hxxps://bucketobs[.]oss-cn-hongkong[.]aliyuncs[.]com/i4Toolls_v9[.]12[.]012_Setuip_x64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076917) | 1160 |
-| 2026/11/27 |     hxxps://apps-is[.]com[.]cn     |  **仿冒爱思助手、传播病毒**  |                           同 1160                            |                            无                            | 1161 |
-| 2026/11/27 |    hxxps://i4tool-qd[.]com[.]cn    |  **仿冒爱思助手、传播病毒**  | hxxps://pub-8c944cde37db4a589e86137d049091b0[.]r2[.]dev/Aliyrne-s3/Lmynrewb/Aisizhushou-i4-win6[.]80[.]8[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076911) | 1162 |
-| 2026/11/27 |     hxxps://i4varko[.]com[.]cn     |  **仿冒爱思助手、传播病毒**  | hxxps://software-download-hk[.]oss-cn-hongkong[.]aliyuncs[.]com/aisizhushou-4[.]5[.]0[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076916) | 1163 |
-| 2026/11/27 |     hxxps://i4tavix[.]com[.]cn     |  **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1164 |
-| 2026/11/27 |   hxxps://i4tool-xsx[.]com[.]cn    |  **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1165 |
-| 2026/11/27 |   hxxps://i4tool-pnc[.]com[.]cn    |  **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1166 |
-| 2026/11/27 |   hxxps://i4toolkent[.]com[.]cn    |  **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1167 |
-| 2026/11/27 |     hxxps://i4zvok[.]com[.]cn      |  **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1168 |
-| 2026/11/27 |     hxxps://i4zuno[.]com[.]cn      |  **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1169 |
-| 2026/11/27 |     hxxps://i4mexo[.]com[.]cn      |  **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1170 |
-| 2026/11/27 |     hxxps://i4nexu[.]com[.]cn      |  **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1171 |
-| 2026/11/27 |     hxxps://i4xiro[.]com[.]cn      |  **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1172 |
-| 2026/11/27 |   hxxps://i4toolawin[.]com[.]cn    |  **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1173 |
-| 2026/11/27 |     hxxps://i4qeno[.]com[.]cn      |  **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1174 |
-| 2026/11/27 |         hxxps://i4-mi[.]cn         |  **仿冒爱思助手、传播病毒**  | hxxps://i4-mi[.]cn/generated_pages/moban40/static/download/i4Tools[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076918) | 1175 |
-| 2026/11/27 |     hxxps://www[.]i4-pc1[.]com     |  **仿冒爱思助手、传播病毒**  | hxxps://001-ascjkasckj-acshkask-xnzjsknka[.]oss-ap-southeast-1[.]aliyuncs[.]com/i4Tools_Setup_x6420260921_222527[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076915) | 1176 |
-|   ——————   |        ————————————————————        |       ———————————————        |                ——————————————————————————————                |                        ——————————                        | ———  |
+|    日期    |               URL                |            类别             |                           有效载荷                           |                         URLhaus                          | 编号 |
+| :--------: | :------------------------------: | :-------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :--: |
+| 2026/11/27 |    hxxps://apps-is[.]com[.]cn    | **仿冒爱思助手、传播病毒**  |                           同 1160                            |                            无                            | 1161 |
+| 2026/11/27 |   hxxps://i4tool-qd[.]com[.]cn   | **仿冒爱思助手、传播病毒**  | hxxps://pub-8c944cde37db4a589e86137d049091b0[.]r2[.]dev/Aliyrne-s3/Lmynrewb/Aisizhushou-i4-win6[.]80[.]8[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076911) | 1162 |
+| 2026/11/27 |    hxxps://i4varko[.]com[.]cn    | **仿冒爱思助手、传播病毒**  | hxxps://software-download-hk[.]oss-cn-hongkong[.]aliyuncs[.]com/aisizhushou-4[.]5[.]0[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076916) | 1163 |
+| 2026/11/27 |    hxxps://i4tavix[.]com[.]cn    | **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1164 |
+| 2026/11/27 |  hxxps://i4tool-xsx[.]com[.]cn   | **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1165 |
+| 2026/11/27 |  hxxps://i4tool-pnc[.]com[.]cn   | **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1166 |
+| 2026/11/27 |  hxxps://i4toolkent[.]com[.]cn   | **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1167 |
+| 2026/11/27 |    hxxps://i4zvok[.]com[.]cn     | **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1168 |
+| 2026/11/27 |    hxxps://i4zuno[.]com[.]cn     | **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1169 |
+| 2026/11/27 |    hxxps://i4mexo[.]com[.]cn     | **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1170 |
+| 2026/11/27 |    hxxps://i4nexu[.]com[.]cn     | **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1171 |
+| 2026/11/27 |    hxxps://i4xiro[.]com[.]cn     | **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1172 |
+| 2026/11/27 |  hxxps://i4toolawin[.]com[.]cn   | **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1173 |
+| 2026/11/27 |    hxxps://i4qeno[.]com[.]cn     | **仿冒爱思助手、传播病毒**  |                           同 1163                            |                            无                            | 1174 |
+| 2026/11/27 |        hxxps://i4-mi[.]cn        | **仿冒爱思助手、传播病毒**  | hxxps://i4-mi[.]cn/generated_pages/moban40/static/download/i4Tools[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076918) | 1175 |
+| 2026/11/27 |    hxxps://www[.]i4-pc1[.]com    | **仿冒爱思助手、传播病毒**  | hxxps://001-ascjkasckj-acshkask-xnzjsknka[.]oss-ap-southeast-1[.]aliyuncs[.]com/i4Tools_Setup_x6420260921_222527[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076915) | 1176 |
+| 2026/11/30 | hxxps://www[.]nb1d5v[.]com/dsluc |      **传播银狐病毒**       |                       有，载荷提取失败                       |                            无                            | 1177 |
+| 2026/11/30 |    hxxps://deepseek-qx[.]com     | **仿冒 DeepSeek、传播病毒** |                           同 1177                            |                            无                            | 1178 |
+| 2026/11/30 |    hxxps://deepseek-zy[.]com     | **仿冒 DeepSeek、传播病毒** |                           同 1177                            |                            无                            | 1179 |
+| 2026/11/30 |  hxxps://www[.]deepsseek[.]org   | **仿冒 DeepSeek、传播病毒** |                           同 1177                            |                            无                            | 1180 |
+|   ——————   |       ————————————————————       |       ———————————————       |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 > [!NOTE]
 >
@@ -162,7 +162,7 @@
 
 &emsp;&emsp;[《**“银狐” 威胁动态：官方及网络安全企业文章汇编**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/SilverFox_Articles.md) (已收录 51 篇文章)
 
-&emsp;&emsp;**银狐 IOC 情报合集**：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 2,562 项情报，实时更新)
+&emsp;&emsp;**银狐 IOC 情报合集**：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 2,576 项情报，实时更新)
 
 ## 人工智能 (AI)
 
