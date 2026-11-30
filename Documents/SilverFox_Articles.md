@@ -9,6 +9,26 @@
 
 ### 文章
 
+[055]  
+《[**戳破合法的面具：银狐类活动中合法签名远控与深层驻留技术分析**](https://mp.weixin.qq.com/s/IBK1-KVyAb8_8HLQUiHkPw)》  
+**腾讯安全威胁情报中心 (深圳市腾讯计算机系统有限公司)**，2026 年 11 月  
+网址：[https://mp.weixin.qq.com/s/IBK1-KVyAb8_8HLQUiHkPw](https://mp.weixin.qq.com/s/IBK1-KVyAb8_8HLQUiHkPw)
+
+[054]  
+《[**你刚装的MT4，可能是会远控的眼睛**](https://mp.weixin.qq.com/s/JsifxswYHKE-haiMDOt3IQ)》  
+**瑞星 (北京瑞星网安技术股份有限公司)**，2026 年 11 月  
+网址：[https://mp.weixin.qq.com/s/JsifxswYHKE-haiMDOt3IQ](https://mp.weixin.qq.com/s/JsifxswYHKE-haiMDOt3IQ)
+
+[053]  
+《[**安全预警：警惕 “银狐” 木马仿冒腾讯电脑管家安装包传播**](https://mp.weixin.qq.com/s/Sd75xgpFZUv4DCuyhLtRFQ)》  
+**江民科技 (北京江民新科技术有限公司)**，2026 年 11 月  
+网址：[https://mp.weixin.qq.com/s/Sd75xgpFZUv4DCuyhLtRFQ](https://mp.weixin.qq.com/s/Sd75xgpFZUv4DCuyhLtRFQ)
+
+[052]  
+《[**谁在阻止电脑关机？揭秘“银狐”木马新变种**](https://mp.weixin.qq.com/s/kkAThL3WCEuTCqYJHZyQsQ)》  
+**亚信集团 (亚信智能科技集团股份有限公司)**，2026 年 11 月  
+网址：[https://mp.weixin.qq.com/s/kkAThL3WCEuTCqYJHZyQsQ](https://mp.weixin.qq.com/s/kkAThL3WCEuTCqYJHZyQsQ)
+
 [051]  
 《[**多人搜索DeepSeek误入高仿网站，电脑被植入“银狐”木马病毒：文件凭空消失，硬盘被格式化，微信还被盗群发垃圾信息**](https://mp.weixin.qq.com/s/2GPk_WByPHdPxhQeTa-LJw)》  
 **极目新闻 (湖北日报传媒集团)**，2026 年 11 月  
