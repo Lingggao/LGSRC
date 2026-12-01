@@ -1169,6 +1169,13 @@
 | 2026/11/27 |       hxxps://jinshandazitong[.]com[.]cn        |  **仿冒金山打字通、传播病毒**   |                           同 1156                            |                            无                            | 1158 |
 | 2026/11/27 |         hxxps://pc-ijinshan[.]com[.]cn          |  **仿冒金山打字通、传播病毒**   |  hxxps://amcchina[.]com/download/win-Bundle%20x643014[.]zip  | [URLhaus Database](https://urlhaus.abuse.ch/url/4076912) | 1159 |
 | 2026/11/27 |            hxxps://pc-is[.]com[.]cn             |   **仿冒爱思助手、传播病毒**    | hxxps://bucketobs[.]oss-cn-hongkong[.]aliyuncs[.]com/i4Toolls_v9[.]12[.]012_Setuip_x64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076917) | 1160 |
+| 2026/11/27 |           hxxps://apps-is[.]com[.]cn            |   **仿冒爱思助手、传播病毒**    |                           同 1160                            |                            无                            | 1161 |
+| 2026/11/27 |          hxxps://i4tool-qd[.]com[.]cn           |   **仿冒爱思助手、传播病毒**    | hxxps://pub-8c944cde37db4a589e86137d049091b0[.]r2[.]dev/Aliyrne-s3/Lmynrewb/Aisizhushou-i4-win6[.]80[.]8[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076911) | 1162 |
+| 2026/11/27 |           hxxps://i4varko[.]com[.]cn            |   **仿冒爱思助手、传播病毒**    | hxxps://software-download-hk[.]oss-cn-hongkong[.]aliyuncs[.]com/aisizhushou-4[.]5[.]0[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076916) | 1163 |
+| 2026/11/27 |           hxxps://i4tavix[.]com[.]cn            |   **仿冒爱思助手、传播病毒**    |                           同 1163                            |                            无                            | 1164 |
+| 2026/11/27 |          hxxps://i4tool-xsx[.]com[.]cn          |   **仿冒爱思助手、传播病毒**    |                           同 1163                            |                            无                            | 1165 |
+| 2026/11/27 |          hxxps://i4tool-pnc[.]com[.]cn          |   **仿冒爱思助手、传播病毒**    |                           同 1163                            |                            无                            | 1166 |
+| 2026/11/27 |          hxxps://i4toolkent[.]com[.]cn          |   **仿冒爱思助手、传播病毒**    |                           同 1163                            |                            无                            | 1167 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
