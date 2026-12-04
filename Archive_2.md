@@ -1184,6 +1184,21 @@
 | 2026/11/27 |          hxxps://i4toolawin[.]com[.]cn          |   **仿冒爱思助手、传播病毒**    |                           同 1163                            |                            无                            | 1173 |
 | 2026/11/27 |            hxxps://i4qeno[.]com[.]cn            |   **仿冒爱思助手、传播病毒**    |                           同 1163                            |                            无                            | 1174 |
 | 2026/11/27 |               hxxps://i4-mi[.]cn                |   **仿冒爱思助手、传播病毒**    | hxxps://i4-mi[.]cn/generated_pages/moban40/static/download/i4Tools[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076918) | 1175 |
+| 2026/11/27 |           hxxps://www[.]i4-pc1[.]com            |   **仿冒爱思助手、传播病毒**    | hxxps://001-ascjkasckj-acshkask-xnzjsknka[.]oss-ap-southeast-1[.]aliyuncs[.]com/i4Tools_Setup_x6420260921_222527[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4076915) | 1176 |
+| 2026/11/30 |        hxxps://www[.]nb1d5v[.]com/dsluc         |        **传播银狐病毒**         |                       有，载荷提取失败                       | [URLhaus Database](https://urlhaus.abuse.ch/url/4080990) | 1177 |
+| 2026/11/30 |            hxxps://deepseek-qx[.]com            |   **仿冒 DeepSeek、传播病毒**   |                           同 1177                            |                            无                            | 1178 |
+| 2026/11/30 |            hxxps://deepseek-zy[.]com            |   **仿冒 DeepSeek、传播病毒**   |                           同 1177                            |                            无                            | 1179 |
+| 2026/11/30 |          hxxps://www[.]deepsseek[.]org          |   **仿冒 DeepSeek、传播病毒**   |                           同 1177                            |                            无                            | 1180 |
+| 2026/12/1  |         hxxps://metatrrader4[.]com[.]cn         | **仿冒 MetaTrader 4、传播病毒** |    (随机跳转) hxxps://2621web[.]metatrader4-app[.]com 等     |                            无                            | 1181 |
+| 2026/12/1  |     hxxps://2966web[.]metatrader4-app[.]com     | **仿冒 MetaTrader 4、传播病毒** |                       有，载荷提取失败                       |                            无                            | 1182 |
+| 2026/12/1  |     hxxps://2200web[.]metatrader4-app[.]com     | **仿冒 MetaTrader 4、传播病毒** |  同 1181，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1183 |
+| 2026/12/1  |     hxxps://www[.]metataraderqq5[.]com[.]cn     | **仿冒 MetaTrader 5、传播病毒** |               hxxps://metatrader5ye[.]com[.]cn               |                            无                            | 1184 |
+| 2026/12/1  |        hxxps://metatrader5ye[.]com[.]cn         | **仿冒 MetaTrader 5、传播病毒** | hxxps://mt5-1[.]oss-cn-hongkong[.]aliyuncs[.]com/MetaTrader%205[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4084718) | 1185 |
+| 2026/12/1  |     hxxps://www[.]metataraderee5[.]com[.]cn     | **仿冒 MetaTrader 5、传播病毒** |                           同 1184                            |                            无                            | 1186 |
+| 2026/12/1  |     hxxps://www[.]metataraderuu5[.]com[.]cn     | **仿冒 MetaTrader 5、传播病毒** |                           同 1184                            |                            无                            | 1187 |
+| 2026/12/2  |              hxxps://qishuims[.]cn              |   **仿冒汽水音乐、传播病毒**    | hxxps://0016-asdgfhghjghfgdf-dfnghfdsdddffmgfd-nfgfgdnmnbvds[.]oss-ap-southeast-1[.]aliyuncs[.]com/Soda_Music_Setup_20261126[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4086200) | 1188 |
+| 2026/12/2  |       hxxps://www[.]qishuiiii[.]com[.]cn        |   **仿冒汽水音乐、传播病毒**    |       (随机跳转) hxxps://1786web[.]cdn-qishui[.]com 等       |                            无                            | 1189 |
+| 2026/12/2  |       hxxps://1786web[.]cdn-qishui[.]com        |   **仿冒汽水音乐、传播病毒**    |                       有，载荷提取失败                       |                            无                            | 1190 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---

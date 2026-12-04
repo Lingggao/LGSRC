@@ -9,6 +9,11 @@
 
 ### 文章
 
+[056]  
+《[**关于“银狐”木马“灰鹦（G04）”团伙攻击态势深入分析报告**](https://mp.weixin.qq.com/s/zQjBIDTE42JZ2yB-IX5nRA)》  
+**国家计算机网络应急技术处理协调中心**，2026 年 12 月  
+网址：[https://mp.weixin.qq.com/s/zQjBIDTE42JZ2yB-IX5nRA](https://mp.weixin.qq.com/s/zQjBIDTE42JZ2yB-IX5nRA)
+
 [055]  
 《[**戳破合法的面具：银狐类活动中合法签名远控与深层驻留技术分析**](https://mp.weixin.qq.com/s/IBK1-KVyAb8_8HLQUiHkPw)》  
 **腾讯安全威胁情报中心 (深圳市腾讯计算机系统有限公司)**，2026 年 11 月  
