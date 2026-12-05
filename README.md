@@ -58,9 +58,9 @@
 
 ## 数据
 
-&emsp;&emsp;上次更新时间：2026 年 12 月 5 日 3:00 (GMT+8)
+&emsp;&emsp;上次更新时间：2026 年 12 月 5 日 22:00 (GMT+8)
 
-&emsp;&emsp;**截至 2026 年 12 月 5 日，本中心已打击计算机病毒 / 恶意软件 2,100 个、恶意网站 1,210 个，累计为潜在受害者规避经济损失约 8,925,000 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
+&emsp;&emsp;**截至 2026 年 12 月 5 日，本中心已打击计算机病毒 / 恶意软件 2,106 个、恶意网站 1,222 个，累计为潜在受害者规避经济损失约 8,950,500 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
 
 &emsp;&emsp;在对抗网络犯罪的崇高事业中，本中心仅承担了少量协调类工作。**恶意载荷从发现到清除，离不开国家有关部门、安全社区与研究员、杀毒软件厂商及威胁情报提供商的共同努力**。在此，谨向他们致以诚挚谢意。
 
@@ -100,6 +100,12 @@
 | 2026/12/5  |    DeepSeek  (2).exe     |   **银狐 (SilverFox)**   | ab9213efb355d15c96434cba66b64ecee7723fc0df5b893f0058f04b328d1f6f | 5bf8dbe8-3480-46da-808f-a55a29bcbf3f | [VirusTotal](https://www.virustotal.com/gui/file/ab9213efb355d15c96434cba66b64ecee7723fc0df5b893f0058f04b328d1f6f) (26) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/ab9213efb355d15c96434cba66b64ecee7723fc0df5b893f0058f04b328d1f6f) | 2098 |
 | 2026/12/5  |   dpinst_x64.in_1.exe    | **银狐 (SilverFox.PHL)** | d31201694940785528f9e9a7dccea1204d4b7a3303dc4c348e4f81464eae701e | 90f045fe-573f-4b5a-b71f-6b7c21852889 | [VirusTotal](https://www.virustotal.com/gui/file/d31201694940785528f9e9a7dccea1204d4b7a3303dc4c348e4f81464eae701e) (19) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/d31201694940785528f9e9a7dccea1204d4b7a3303dc4c348e4f81464eae701e) | 2099 |
 | 2026/12/5  |   dpinst_x64.in_2.exe    | **银狐 (SilverFox.PHL)** | f6d6b137683cd7946c81b35bf16e61d51f727377257e06d1654a992da1f1a05a | 868e4944-4dc3-4529-a531-e3f8035e7b61 | [VirusTotal](https://www.virustotal.com/gui/file/f6d6b137683cd7946c81b35bf16e61d51f727377257e06d1654a992da1f1a05a) (16) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/f6d6b137683cd7946c81b35bf16e61d51f727377257e06d1654a992da1f1a05a) | 2100 |
+| 2026/12/5  |    haiwangchuhai.exe     |   **银狐 (SilverFox)**   | 3f26c71e8e265dd7af98a27ca2003ff64ecc28dbbd3bcae5c7a6f19996483590 |                                      | [VirusTotal](https://www.virustotal.com/gui/file/3f26c71e8e265dd7af98a27ca2003ff64ecc28dbbd3bcae5c7a6f19996483590) (23) |                  [MalwareBazaar Database]()                  | 2101 |
+| 2026/12/5  | haiwangchuhai-1.9···.exe |   **银狐 (SilverFox)**   | b546c97fe6efe1d6053060f00c9cef6d91acc035f491a4d4363e1cc88d5ba074 |                                      | [VirusTotal](https://www.virustotal.com/gui/file/b546c97fe6efe1d6053060f00c9cef6d91acc035f491a4d4363e1cc88d5ba074) (1) |                  [MalwareBazaar Database]()                  | 2102 |
+| 2026/12/5  | haiwangchuhaimis···.exe  |   **银狐 (SilverFox)**   | 620b811dfdea921e1a820061308dfb5067671a6de36ea13db28ed1ffd6a872a0 |                                      | [VirusTotal](https://www.virustotal.com/gui/file/620b811dfdea921e1a820061308dfb5067671a6de36ea13db28ed1ffd6a872a0) (12) |                  [MalwareBazaar Database]()                  | 2103 |
+| 2026/12/5  |   haiwangchuhaix64.exe   |   **银狐 (SilverFox)**   | 488db090896f39efcc5ecb065cf2b988a62b5f072c09ce6ca52b953d64332ff8 |                                      | [VirusTotal](https://www.virustotal.com/gui/file/488db090896f39efcc5ecb065cf2b988a62b5f072c09ce6ca52b953d64332ff8) (3) |                  [MalwareBazaar Database]()                  | 2104 |
+| 2026/12/5  |  haiwangchuhaix642.exe   |   **银狐 (SilverFox)**   | a7329e4ac5024e5bca07ede471ccb0bfdb905fa7f76afb886304f9df8f0f794a |                                      | [VirusTotal](https://www.virustotal.com/gui/file/a7329e4ac5024e5bca07ede471ccb0bfdb905fa7f76afb886304f9df8f0f794a) (4) |                  [MalwareBazaar Database]()                  | 2105 |
+| 2026/12/5  |   ···HiawanGchuXia.exe   |   **银狐 (SilverFox)**   | 8c6ee3089b97ece0db2df868d5c561fb13f4ed6cda8bacea4526c0950ae97819 |                                      | [VirusTotal](https://www.virustotal.com/gui/file/8c6ee3089b97ece0db2df868d5c561fb13f4ed6cda8bacea4526c0950ae97819) (8) |                  [MalwareBazaar Database]()                  | 2106 |
 |   ——————   |       ————————————       |       ————————————       |             ———————————————————————————————————              |         ————————————————————         |                           ————————                           |                         ————————————                         | ———  |
 
 > [!NOTE]
@@ -136,6 +142,18 @@
 | 2026/12/5 |      hxxps://deepseekrg[.]com[.]cn      | **仿冒 DeepSeek、传播病毒** |                           同 1205                            |                            无                            | 1208 |
 | 2026/12/5 |   hxxps://www[.]deepseekuk[.]com[.]cn   | **仿冒 DeepSeek、传播病毒** |                           同 1205                            |                            无                            | 1209 |
 | 2026/12/5 |  hxxps://www[.]deepseek-elk[.]com[.]cn  | **仿冒 DeepSeek、传播病毒** |                           同 1205                            |                            无                            | 1210 |
+| 2026/12/5 |       https://www.haiwanggapp.com       | **仿冒海王出海、传播病毒**  | https://easy-chat-168.oss-cn-hongkong.aliyuncs.com/haiwangchuhaix64.zip |                            无                            | 1211 |
+| 2026/12/5 |         https://haiwnagsapp.com         | **仿冒海王出海、传播病毒**  | https://haiwnagsapp.com/generated_pages/moban47/static/pkg/haiwangchuhai.zip |                            无                            | 1212 |
+| 2026/12/5 |       https://haiwangapps-gf.com        | **仿冒海王出海、传播病毒**  | https://guanwangzhuanyonxiazai-oss-cn-heinglan-aliyuncs.xyz/haiwangchuhaix64.zip |                            无                            | 1213 |
+| 2026/12/5 |       https://gf-haiwangapps.com        | **仿冒海王出海、传播病毒**  |                           同 1213                            |                            无                            | 1214 |
+| 2026/12/5 |       https://haiwangapps-zh.com        | **仿冒海王出海、传播病毒**  |                           同 1213                            |                            无                            | 1215 |
+| 2026/12/5 |       https://haiwangapps-pc.com        | **仿冒海王出海、传播病毒**  |                           同 1213                            |                            无                            | 1216 |
+| 2026/12/5 |       https://io-haiwangapps.com        | **仿冒海王出海、传播病毒**  |                           同 1213                            |                            无                            | 1217 |
+| 2026/12/5 |          https://haiwangg.com           | **仿冒海王出海、传播病毒**  | https://aisizhushouaisl.oss-cn-hongkong.aliyuncs.com/haiwangchuhaimis-winx64.zip |                            无                            | 1218 |
+| 2026/12/5 |       https://haiwangapps.com.cn        | **仿冒海王出海、传播病毒**  |                           同 1218                            |                            无                            | 1219 |
+| 2026/12/5 |       https://haiwangshcrm.com.cn       | **仿冒海王出海、传播病毒**  | https://asd123456-1511914515.cos.ap-shanghai.myqcloud.com/winx64-HiawanGchuXia_x188.zip |                            无                            | 1220 |
+| 2026/12/5 |      https://haiwanappgcrm.com.cn       | **仿冒海王出海、传播病毒**  |                           同 1220                            |                            无                            | 1221 |
+| 2026/12/5 |       https://www.haiwangapps.com       | **仿冒海王出海、传播病毒**  | https://www.haiwangapps.com/assets/download/haiwangchuhaix64.zip |                            无                            | 1222 |
 |  ——————   |          ————————————————————           |       ———————————————       |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 > [!NOTE]
@@ -158,7 +176,7 @@
 
 &emsp;&emsp;[《**工作成效报告**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/Impact.md) (二〇二六年十月)
 
-&emsp;&emsp;[《**常被 “银狐” 犯罪团伙仿冒的软件列表及注意事项**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/List.md) (已收录 111 款软件)
+&emsp;&emsp;[《**常被 “银狐” 犯罪团伙仿冒的软件列表及注意事项**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/List.md) (已收录 112 款软件)
 
 &emsp;&emsp;[《**“银狐” 威胁动态：官方及网络安全企业文章汇编**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/SilverFox_Articles.md) (已收录 56 篇文章)
 
