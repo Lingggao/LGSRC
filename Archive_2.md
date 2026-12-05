@@ -1199,6 +1199,18 @@
 | 2026/12/2  |              hxxps://qishuims[.]cn              |   **仿冒汽水音乐、传播病毒**    | hxxps://0016-asdgfhghjghfgdf-dfnghfdsdddffmgfd-nfgfgdnmnbvds[.]oss-ap-southeast-1[.]aliyuncs[.]com/Soda_Music_Setup_20261126[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4086200) | 1188 |
 | 2026/12/2  |       hxxps://www[.]qishuiiii[.]com[.]cn        |   **仿冒汽水音乐、传播病毒**    |       (随机跳转) hxxps://1786web[.]cdn-qishui[.]com 等       |                            无                            | 1189 |
 | 2026/12/2  |       hxxps://1786web[.]cdn-qishui[.]com        |   **仿冒汽水音乐、传播病毒**    |                       有，载荷提取失败                       |                            无                            | 1190 |
+| 2026/12/2  |       hxxps://2508web[.]cdn-qishui[.]com        |   **仿冒汽水音乐、传播病毒**    |  同 1190，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1191 |
+| 2026/12/2  |       hxxps://web[.]qishuiuii[.]com[.]cn        |   **仿冒汽水音乐、传播病毒**    |  同 1190，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1192 |
+| 2026/12/2  |        hxxps://nfc[.]qishuiw[.]com[.]cn         |   **仿冒汽水音乐、传播病毒**    |    (随机跳转) hxxps://1968web[.]cdn-qishui[.]com[.]cn 等     |                            无                            | 1193 |
+| 2026/12/2  |     hxxps://1968web[.]cdn-qishui[.]com[.]cn     |   **仿冒汽水音乐、传播病毒**    | hxxps://pub-fc752faf62a6459e8f660c37c1f4e542[.]r2[.]dev/12[.]1qsyyeasfwxx[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4086201) | 1194 |
+| 2026/12/2  |     hxxps://1809web[.]cdn-qishui[.]com[.]cn     |   **仿冒汽水音乐、传播病毒**    |  同 1194，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1195 |
+| 2026/12/5  |       hxxps://www[.]nb1d5v[.]com/depluck        |        **传播银狐病毒**         |                       有，载荷提取失败                       | [URLhaus Database](https://urlhaus.abuse.ch/url/4091808) | 1196 |
+| 2026/12/5  |     (回头看) hxxps://deepseek-client[.]com      |   **仿冒 DeepSeek、传播病毒**   |                           同 1196                            |                            无                            | 1197 |
+| 2026/12/5  |         hxxps://deepseek-mi[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   | hxxps://app[.]dposs[.]cc/DeepSeek[.]zip?id=EdV5kRAVBe9FxOITMZ2V1U3OAkuIQa9kRE4JNwm-e6LuKmWlBxBFiEWuJZyWtLhz | [URLhaus Database](https://urlhaus.abuse.ch/url/4091791) | 1198 |
+| 2026/12/5  |         hxxps://deepseek-si[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                           同 1198                            |                            无                            | 1199 |
+| 2026/12/5  |        hxxps://web[.]deepserk[.]com[.]cn        |   **仿冒 DeepSeek、传播病毒**   |       (随机跳转) hxxps://2708web[.]zh-deepseek[.]cn 等       |                            无                            | 1200 |
+| 2026/12/5  |       hxxps://2708web[.]zh-deepseek[.]cn        |   **仿冒 DeepSeek、传播病毒**   | hxxps://dleoxp[.]tos-cn-beijing[.]volces[.]com/3204_setup[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4091809) | 1201 |
+| 2026/12/5  |       hxxps://1380web[.]zh-deepseek[.]cn        |   **仿冒 DeepSeek、传播病毒**   |  同 1201，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1202 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
