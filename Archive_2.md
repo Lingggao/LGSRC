@@ -1211,6 +1211,16 @@
 | 2026/12/5  |        hxxps://web[.]deepserk[.]com[.]cn        |   **仿冒 DeepSeek、传播病毒**   |       (随机跳转) hxxps://2708web[.]zh-deepseek[.]cn 等       |                            无                            | 1200 |
 | 2026/12/5  |       hxxps://2708web[.]zh-deepseek[.]cn        |   **仿冒 DeepSeek、传播病毒**   | hxxps://dleoxp[.]tos-cn-beijing[.]volces[.]com/3204_setup[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4091809) | 1201 |
 | 2026/12/5  |       hxxps://1380web[.]zh-deepseek[.]cn        |   **仿冒 DeepSeek、传播病毒**   |  同 1201，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1202 |
+| 2026/12/5  |       hxxps://cn[.]deepseek-et[.]com[.]cn       |   **仿冒 DeepSeek、传播病毒**   |  同 1201，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1203 |
+| 2026/12/5  |         hxxps://www[.]zh-deepseek[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                           同 1201                            |                            无                            | 1204 |
+| 2026/12/5  |      hxxps://www[.]deepseek-asp[.]com[.]cn      |   **仿冒 DeepSeek、传播病毒**   | hxxps://deepseek1203[.]tos-cn-beijing[.]volces[.]com/DeepSeek[.]zip |                            无                            | 1205 |
+| 2026/12/5  |      hxxps://www[.]deepseek-sp[.]com[.]cn       |   **仿冒 DeepSeek、传播病毒**   |                           同 1205                            |                            无                            | 1206 |
+| 2026/12/5  |       hxxps://www[.]deepseekme[.]com[.]cn       |   **仿冒 DeepSeek、传播病毒**   |                           同 1205                            |                            无                            | 1207 |
+| 2026/12/5  |          hxxps://deepseekrg[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                           同 1205                            |                            无                            | 1208 |
+| 2026/12/5  |       hxxps://www[.]deepseekuk[.]com[.]cn       |   **仿冒 DeepSeek、传播病毒**   |                           同 1205                            |                            无                            | 1209 |
+| 2026/12/5  |      hxxps://www[.]deepseek-elk[.]com[.]cn      |   **仿冒 DeepSeek、传播病毒**   |                           同 1205                            |                            无                            | 1210 |
+| 2026/12/5  |         hxxps://www[.]haiwanggapp[.]com         |   **仿冒海王出海、传播病毒**    | hxxps://easy-chat-168[.]oss-cn-hongkong[.]aliyuncs[.]com/haiwangchuhaix64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093560) | 1211 |
+| 2026/12/5  |            hxxps://haiwnagsapp[.]com            |   **仿冒海王出海、传播病毒**    | hxxps://haiwnagsapp[.]com/generated_pages/moban47/static/pkg/haiwangchuhai[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093564) | 1212 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
