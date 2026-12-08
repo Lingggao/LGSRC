@@ -1221,6 +1221,12 @@
 | 2026/12/5  |      hxxps://www[.]deepseek-elk[.]com[.]cn      |   **仿冒 DeepSeek、传播病毒**   |                           同 1205                            |                            无                            | 1210 |
 | 2026/12/5  |         hxxps://www[.]haiwanggapp[.]com         |   **仿冒海王出海、传播病毒**    | hxxps://easy-chat-168[.]oss-cn-hongkong[.]aliyuncs[.]com/haiwangchuhaix64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093560) | 1211 |
 | 2026/12/5  |            hxxps://haiwnagsapp[.]com            |   **仿冒海王出海、传播病毒**    | hxxps://haiwnagsapp[.]com/generated_pages/moban47/static/pkg/haiwangchuhai[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093564) | 1212 |
+| 2026/12/5  |          hxxps://haiwangapps-gf[.]com           |   **仿冒海王出海、传播病毒**    | hxxps://guanwangzhuanyonxiazai-oss-cn-heinglan-aliyuncs[.]xyz/haiwangchuhaix64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093562) | 1213 |
+| 2026/12/5  |          hxxps://gf-haiwangapps[.]com           |   **仿冒海王出海、传播病毒**    |                           同 1213                            |                            无                            | 1214 |
+| 2026/12/5  |          hxxps://haiwangapps-zh[.]com           |   **仿冒海王出海、传播病毒**    |                           同 1213                            |                            无                            | 1215 |
+| 2026/12/5  |          hxxps://haiwangapps-pc[.]com           |   **仿冒海王出海、传播病毒**    |                           同 1213                            |                            无                            | 1216 |
+| 2026/12/5  |          hxxps://io-haiwangapps[.]com           |   **仿冒海王出海、传播病毒**    |                           同 1213                            |                            无                            | 1217 |
+| 2026/12/5  |             hxxps://haiwangg[.]com              |   **仿冒海王出海、传播病毒**    | hxxps://aisizhushouaisl[.]oss-cn-hongkong[.]aliyuncs[.]com/haiwangchuhaimis-winx64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093563) | 1218 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---

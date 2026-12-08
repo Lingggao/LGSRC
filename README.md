@@ -58,9 +58,9 @@
 
 ## 数据
 
-&emsp;&emsp;上次更新时间：2026 年 12 月 7 日 12:00 (GMT+8)
+&emsp;&emsp;上次更新时间：2026 年 12 月 8 日 19:00 (GMT+8)
 
-&emsp;&emsp;**截至 2026 年 12 月 7 日，本中心已打击计算机病毒 / 恶意软件 2,112 个、恶意网站 1,232 个，累计为潜在受害者规避经济损失约 8,976,000 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
+&emsp;&emsp;**截至 2026 年 12 月 8 日，本中心已打击计算机病毒 / 恶意软件 2,116 个、恶意网站 1,238 个，累计为潜在受害者规避经济损失约 8,993,000 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
 
 &emsp;&emsp;在对抗网络犯罪的崇高事业中，本中心仅承担了少量协调类工作。**恶意载荷从发现到清除，离不开国家有关部门、安全社区与研究员、杀毒软件厂商及威胁情报提供商的共同努力**。在此，谨向他们致以诚挚谢意。
 
@@ -80,10 +80,6 @@
 
 |   日期    |           文件名           |           检测           |                            SHA256                            |             Internal ID              |                          VirusTotal                          |                        MalwareBazaar                         | 编号 |
 | :-------: | :------------------------: | :----------------------: | :----------------------------------------------------------: | :----------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :--: |
-| 2026/12/2 |     12.1qsyyeasfwa.exe     |   **银狐 (SilverFox)**   | d1dc4f2f18d7173ce94e2a621c1862b045b34f997dc27116122bea0597245b56 | c8aacb18-36f7-4ea6-bd87-4a37f24c677d | [VirusTotal](https://www.virustotal.com/gui/file/d1dc4f2f18d7173ce94e2a621c1862b045b34f997dc27116122bea0597245b56) (19) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/d1dc4f2f18d7173ce94e2a621c1862b045b34f997dc27116122bea0597245b56) | 2093 |
-| 2026/12/2 |  Soda_Music···234305.exe   |   **银狐 (SilverFox)**   | 492d33527883dbb1fcee6b5c7d858795e04ad0ed55e122b54c7b292a38cdee73 | 31e204eb-d11d-4fca-bd6a-529a9b7104d8 | [VirusTotal](https://www.virustotal.com/gui/file/492d33527883dbb1fcee6b5c7d858795e04ad0ed55e122b54c7b292a38cdee73) (1) |                              无                              | 2094 |
-| 2026/12/2 |       SodaMusic.exe        |   **银狐 (SilverFox)**   | 64d7094bae3c2ae558ada0faa97b3c43e423584ae517665cbf43bb192f96c81f | 9a4e40d1-7d00-438c-bc18-2f6f806ea2d8 | [VirusTotal](https://www.virustotal.com/gui/file/64d7094bae3c2ae558ada0faa97b3c43e423584ae517665cbf43bb192f96c81f) (3) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/64d7094bae3c2ae558ada0faa97b3c43e423584ae517665cbf43bb192f96c81f) | 2095 |
-| 2026/12/2 |     SodaMusic_x64.exe      |   **银狐 (SilverFox)**   | 6dba980f4b3d5579a0f5e633271ab2e2bf45985993c287a90a8c06ef59f3c59c | 90513412-3f00-4aae-9d88-762df309f81a | [VirusTotal](https://www.virustotal.com/gui/file/6dba980f4b3d5579a0f5e633271ab2e2bf45985993c287a90a8c06ef59f3c59c) (2) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/6dba980f4b3d5579a0f5e633271ab2e2bf45985993c287a90a8c06ef59f3c59c) | 2096 |
 | 2026/12/5 |       3204_setup.exe       |   **银狐 (SilverFox)**   | ee10f638ccd9227641f2eeeccf831f82663acb245eaab7a48f4f86452806d632 | aa7116d4-724d-4925-86e2-0292180fab01 | [VirusTotal](https://www.virustotal.com/gui/file/ee10f638ccd9227641f2eeeccf831f82663acb245eaab7a48f4f86452806d632) (39) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/ee10f638ccd9227641f2eeeccf831f82663acb245eaab7a48f4f86452806d632) | 2097 |
 | 2026/12/5 |     DeepSeek  (2).exe      |   **银狐 (SilverFox)**   | ab9213efb355d15c96434cba66b64ecee7723fc0df5b893f0058f04b328d1f6f | 5bf8dbe8-3480-46da-808f-a55a29bcbf3f | [VirusTotal](https://www.virustotal.com/gui/file/ab9213efb355d15c96434cba66b64ecee7723fc0df5b893f0058f04b328d1f6f) (26) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/ab9213efb355d15c96434cba66b64ecee7723fc0df5b893f0058f04b328d1f6f) | 2098 |
 | 2026/12/5 |    dpinst_x64.in_1.exe     | **银狐 (SilverFox.PHL)** | d31201694940785528f9e9a7dccea1204d4b7a3303dc4c348e4f81464eae701e | 90f045fe-573f-4b5a-b71f-6b7c21852889 | [VirusTotal](https://www.virustotal.com/gui/file/d31201694940785528f9e9a7dccea1204d4b7a3303dc4c348e4f81464eae701e) (19) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/d31201694940785528f9e9a7dccea1204d4b7a3303dc4c348e4f81464eae701e) | 2099 |
@@ -100,6 +96,10 @@
 | 2026/12/7 |  Yiwaiwai Build···132.msi  |   **银狐 (SilverFox)**   | 875904f4bc83aecf1d98903c3d49653acf590fae7fbd9ec91e9e3ba3e8ce989f | 33d95209-0a71-435c-bd29-882e9c613f01 | [VirusTotal](https://www.virustotal.com/gui/file/875904f4bc83aecf1d98903c3d49653acf590fae7fbd9ec91e9e3ba3e8ce989f) (7) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/875904f4bc83aecf1d98903c3d49653acf590fae7fbd9ec91e9e3ba3e8ce989f) | 2110 |
 | 2026/12/7 | Yiwaiwai BuilF.1.1.1.7.msi |   **银狐 (SilverFox)**   | f6220eb1a723a0c72900d2519c460a896b9438ce353ac19727e8c0bfa7b75bfb | a09570e6-4d2b-4728-a368-059c362bc0d3 | [VirusTotal](https://www.virustotal.com/gui/file/f6220eb1a723a0c72900d2519c460a896b9438ce353ac19727e8c0bfa7b75bfb) (11) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/f6220eb1a723a0c72900d2519c460a896b9438ce353ac19727e8c0bfa7b75bfb) | 2111 |
 | 2026/12/7 |   Yiwaiwai Pro···144.exe   |   **银狐 (SilverFox)**   | 9d541cae3234a7d646f0a09caab322f0cee73db18e40e25dbc53473f7ddb8c9e | c4d634d9-9dfe-40c0-af18-f777760f62ca | [VirusTotal](https://www.virustotal.com/gui/file/9d541cae3234a7d646f0a09caab322f0cee73db18e40e25dbc53473f7ddb8c9e) (7) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/9d541cae3234a7d646f0a09caab322f0cee73db18e40e25dbc53473f7ddb8c9e) | 2112 |
+| 2026/12/8 |    AJz_hellgpMaj···.exe    |   **银狐 (SilverFox)**   | cf5a2e0eab109308be4d4574806c11cf4b1ae940e5d7d6d2f9ee1691ca584e54 | b9bea855-b83e-4e8f-9373-8c4bd83d202b | [VirusTotal](https://www.virustotal.com/gui/file/cf5a2e0eab109308be4d4574806c11cf4b1ae940e5d7d6d2f9ee1691ca584e54) (2) |                              无                              | 2113 |
+| 2026/12/8 |  Hello-GPT_1.4.77···.exe   | **银狐 (SilverFox.sa)**  | 7754b573e8e55354e5618a058222bd8cb26a25ea88ab1ff52b98bdf53689f324 | efab5fb0-c371-407b-bc30-6c7cb5340126 | [VirusTotal](https://www.virustotal.com/gui/file/7754b573e8e55354e5618a058222bd8cb26a25ea88ab1ff52b98bdf53689f324) (5) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/7754b573e8e55354e5618a058222bd8cb26a25ea88ab1ff52b98bdf53689f324) | 2114 |
+| 2026/12/8 |       Hello-win.exe        |   **银狐 (SilverFox)**   | 1079d17f8873eba9de86f7fdd0731ff33eacf0e996cf80aa2ae60a380ae74b83 | f8f33c58-2d3d-484d-8079-8aae7d194700 | [VirusTotal](https://www.virustotal.com/gui/file/1079d17f8873eba9de86f7fdd0731ff33eacf0e996cf80aa2ae60a380ae74b83) (8) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/1079d17f8873eba9de86f7fdd0731ff33eacf0e996cf80aa2ae60a380ae74b83) | 2115 |
+| 2026/12/8 |      Instrasllrap.exe      | **银狐 (SilverFox.sj)**  | 7b397ebbfbedb4755484159674c4abcabac77b27c9b4a884dbd69fe26c03f0e9 | 6ed99595-0995-48eb-9c6f-c92b386a676e | [VirusTotal](https://www.virustotal.com/gui/file/7b397ebbfbedb4755484159674c4abcabac77b27c9b4a884dbd69fe26c03f0e9) (35) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/7b397ebbfbedb4755484159674c4abcabac77b27c9b4a884dbd69fe26c03f0e9) | 2116 |
 |  ——————   |        ————————————        |       ————————————       |             ———————————————————————————————————              |         ————————————————————         |                           ————————                           |                         ————————————                         | ———  |
 
 > [!NOTE]
@@ -114,29 +114,29 @@
 >
 > &emsp;为确保安全，网站地址将用 “hxxps://” 与 “[.]” 进行替换。**切勿尝试访问表格中列出的任何网址**。
 
-|   日期    |                 URL                 |            类别            |                           有效载荷                           |                         URLhaus                          | 编号 |
-| :-------: | :---------------------------------: | :------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :--: |
-| 2026/12/5 |    hxxps://haiwangapps-gf[.]com     | **仿冒海王出海、传播病毒** | hxxps://guanwangzhuanyonxiazai-oss-cn-heinglan-aliyuncs[.]xyz/haiwangchuhaix64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093562) | 1213 |
-| 2026/12/5 |    hxxps://gf-haiwangapps[.]com     | **仿冒海王出海、传播病毒** |                           同 1213                            |                            无                            | 1214 |
-| 2026/12/5 |    hxxps://haiwangapps-zh[.]com     | **仿冒海王出海、传播病毒** |                           同 1213                            |                            无                            | 1215 |
-| 2026/12/5 |    hxxps://haiwangapps-pc[.]com     | **仿冒海王出海、传播病毒** |                           同 1213                            |                            无                            | 1216 |
-| 2026/12/5 |    hxxps://io-haiwangapps[.]com     | **仿冒海王出海、传播病毒** |                           同 1213                            |                            无                            | 1217 |
-| 2026/12/5 |       hxxps://haiwangg[.]com        | **仿冒海王出海、传播病毒** | hxxps://aisizhushouaisl[.]oss-cn-hongkong[.]aliyuncs[.]com/haiwangchuhaimis-winx64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093563) | 1218 |
-| 2026/12/5 |   hxxps://haiwangapps[.]com[.]cn    | **仿冒海王出海、传播病毒** |                           同 1218                            |                            无                            | 1219 |
-| 2026/12/5 |   hxxps://haiwangshcrm[.]com[.]cn   | **仿冒海王出海、传播病毒** | hxxps://asd123456-1511914515[.]cos[.]ap-shanghai[.]myqcloud[.]com/winx64-HiawanGchuXia_x188[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093561) | 1220 |
-| 2026/12/5 |  hxxps://haiwanappgcrm[.]com[.]cn   | **仿冒海王出海、传播病毒** |                           同 1220                            |                            无                            | 1221 |
-| 2026/12/5 |   hxxps://www[.]haiwangapps[.]com   | **仿冒海王出海、传播病毒** | hxxps://www[.]haiwangapps[.]com/assets/download/haiwangchuhaix64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093565) | 1222 |
-| 2026/12/7 |      hxxps://yiwwer[.]com[.]cn      |  **仿冒易歪歪、传播病毒**  | hxxps://2026eww[.]oss-cn-hongkong[.]aliyuncs[.]com/eww-setupx64-1[.]3[.]6[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4115465) | 1223 |
-| 2026/12/7 | hxxps://devices[.]eyy255[.]com[.]cn |  **仿冒易歪歪、传播病毒**  |       (随机跳转) hxxps://2008web[.]eyy250-app[.]com 等       |                            无                            | 1224 |
-| 2026/12/7 | hxxps://2008web[.]eyy250-app[.]com  |  **仿冒易歪歪、传播病毒**  |                       有，载荷提取失败                       |                            无                            | 1225 |
-| 2026/12/7 | hxxps://2569web[.]eyy250-app[.]com  |  **仿冒易歪歪、传播病毒**  |  同 1225，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1226 |
-| 2026/12/7 |         hxxps://vveyy[.]cn          |  **仿冒易歪歪、传播病毒**  | hxxps://guanfangapp[.]oss-ap-southeast-1[.]aliyuncs[.]com/Yiwaiwai%20Build%20Version%20132[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4114766) | 1227 |
-| 2026/12/7 |        hxxps://eyy520[.]com         |  **仿冒易歪歪、传播病毒**  | hxxps://win-download[.]org/Yiwaiwai%20Pro%20Version144[.]exe_2RJhj[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4114768) | 1228 |
-| 2026/12/7 |         hxxps://eyyweb[.]cn         |  **仿冒易歪歪、传播病毒**  | hxxps://guanwang1688[.]oss-ap-southeast-1[.]aliyuncs[.]com/Yiwaiwai%20BuilF[.]1[.]1[.]1[.]7[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4114767) | 1229 |
-| 2026/12/7 |        hxxps://cn-eyy[.]com         |  **仿冒易歪歪、传播病毒**  | hxxps://dowelamsla-vica15789[.]oss-cn-hongkong[.]aliyuncs[.]com/XA_eyyskotp_nx1249_2[.]6[.]8[.]zip |                            无                            | 1230 |
-| 2026/12/7 |        hxxps://eyyweb[.]com         |  **仿冒易歪歪、传播病毒**  | hxxps://download-online[.]top/eyy/1[.]9[.]9[.]8/Setup[.]zip  | [URLhaus Database](https://urlhaus.abuse.ch/url/4114769) | 1231 |
-| 2026/12/7 |      hxxps://eyyweb[.]com[.]cn      |  **仿冒易歪歪、传播病毒**  | hxxps://yiruautgwaivg[.]oss-ap-southeast-3[.]aliyuncs[.]com/yiwaiwai-x64-win-7[.]2[.]1[.]zip |                            无                            | 1232 |
-|  ——————   |        ————————————————————         |      ———————————————       |                ——————————————————————————————                |                        ——————————                        | ———  |
+|   日期    |                 URL                 |            类别             |                           有效载荷                           |                         URLhaus                          | 编号 |
+| :-------: | :---------------------------------: | :-------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :--: |
+| 2026/12/5 |   hxxps://haiwangapps[.]com[.]cn    | **仿冒海王出海、传播病毒**  |                           同 1218                            |                            无                            | 1219 |
+| 2026/12/5 |   hxxps://haiwangshcrm[.]com[.]cn   | **仿冒海王出海、传播病毒**  | hxxps://asd123456-1511914515[.]cos[.]ap-shanghai[.]myqcloud[.]com/winx64-HiawanGchuXia_x188[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093561) | 1220 |
+| 2026/12/5 |  hxxps://haiwanappgcrm[.]com[.]cn   | **仿冒海王出海、传播病毒**  |                           同 1220                            |                            无                            | 1221 |
+| 2026/12/5 |   hxxps://www[.]haiwangapps[.]com   | **仿冒海王出海、传播病毒**  | hxxps://www[.]haiwangapps[.]com/assets/download/haiwangchuhaix64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093565) | 1222 |
+| 2026/12/7 |      hxxps://yiwwer[.]com[.]cn      |  **仿冒易歪歪、传播病毒**   | hxxps://2026eww[.]oss-cn-hongkong[.]aliyuncs[.]com/eww-setupx64-1[.]3[.]6[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4115465) | 1223 |
+| 2026/12/7 | hxxps://devices[.]eyy255[.]com[.]cn |  **仿冒易歪歪、传播病毒**   |       (随机跳转) hxxps://2008web[.]eyy250-app[.]com 等       |                            无                            | 1224 |
+| 2026/12/7 | hxxps://2008web[.]eyy250-app[.]com  |  **仿冒易歪歪、传播病毒**   |                       有，载荷提取失败                       |                            无                            | 1225 |
+| 2026/12/7 | hxxps://2569web[.]eyy250-app[.]com  |  **仿冒易歪歪、传播病毒**   |  同 1225，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1226 |
+| 2026/12/7 |         hxxps://vveyy[.]cn          |  **仿冒易歪歪、传播病毒**   | hxxps://guanfangapp[.]oss-ap-southeast-1[.]aliyuncs[.]com/Yiwaiwai%20Build%20Version%20132[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4114766) | 1227 |
+| 2026/12/7 |        hxxps://eyy520[.]com         |  **仿冒易歪歪、传播病毒**   | hxxps://win-download[.]org/Yiwaiwai%20Pro%20Version144[.]exe_2RJhj[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4114768) | 1228 |
+| 2026/12/7 |         hxxps://eyyweb[.]cn         |  **仿冒易歪歪、传播病毒**   | hxxps://guanwang1688[.]oss-ap-southeast-1[.]aliyuncs[.]com/Yiwaiwai%20BuilF[.]1[.]1[.]1[.]7[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4114767) | 1229 |
+| 2026/12/7 |        hxxps://cn-eyy[.]com         |  **仿冒易歪歪、传播病毒**   | hxxps://dowelamsla-vica15789[.]oss-cn-hongkong[.]aliyuncs[.]com/XA_eyyskotp_nx1249_2[.]6[.]8[.]zip |                            无                            | 1230 |
+| 2026/12/7 |        hxxps://eyyweb[.]com         |  **仿冒易歪歪、传播病毒**   | hxxps://download-online[.]top/eyy/1[.]9[.]9[.]8/Setup[.]zip  | [URLhaus Database](https://urlhaus.abuse.ch/url/4114769) | 1231 |
+| 2026/12/7 |      hxxps://eyyweb[.]com[.]cn      |  **仿冒易歪歪、传播病毒**   | hxxps://yiruautgwaivg[.]oss-ap-southeast-3[.]aliyuncs[.]com/yiwaiwai-x64-win-7[.]2[.]1[.]zip |                            无                            | 1232 |
+| 2026/12/8 |     hxxps://www[.]helloiu[.]com     | **仿冒 HelloGPT、传播病毒** | hxxps://widows[.]oss-cn-hongkong[.]aliyuncs[.]com/Hello-win[.]zip |                            无                            | 1233 |
+| 2026/12/8 |    hxxps://hellogpti[.]com[.]cn     | **仿冒 HelloGPT、传播病毒** | hxxps://hellgpt[.]oss-cn-hongkong[.]aliyuncs[.]com/Hello-GPT_1[.]4[.]77_x64[.]zip |                            无                            | 1234 |
+| 2026/12/8 |    hxxps://hellogptt[.]org[.]cn     | **仿冒 HelloGPT、传播病毒** |                           同 1234                            |                            无                            | 1235 |
+| 2026/12/8 |      hxxps://ai-hellogpt[.]com      | **仿冒 HelloGPT、传播病毒** | hxxps://aajsoivonme-12369[.]oss-cn-hongkong[.]aliyuncs[.]com/AJz_hellgpMaj_ka129_1[.]0[.]6[.]8[.]zip |                            无                            | 1236 |
+| 2026/12/8 |       hxxps://hallogpt[.]com        | **仿冒 HelloGPT、传播病毒** |                           同 1236                            |                            无                            | 1237 |
+| 2026/12/8 |   hxxps://hellogpt-bn[.]com[.]cn    | **仿冒 HelloGPT、传播病毒** | hxxps://pub-7651d80893144823b4a664cedf4a3850[.]r2[.]dev/Instrasllrap[.]zip |                            无                            | 1238 |
+|  ——————   |        ————————————————————         |       ———————————————       |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 > [!NOTE]
 >
@@ -162,7 +162,7 @@
 
 &emsp;&emsp;[《**“银狐” 威胁动态：官方及网络安全企业文章汇编**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/SilverFox_Articles.md) (已收录 56 篇文章)
 
-&emsp;&emsp;**银狐 IOC 情报合集**：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 2,697 项情报，实时更新)
+&emsp;&emsp;**银狐 IOC 情报合集**：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 2,718 项情报，实时更新)
 
 ## 人工智能 (AI)
 
