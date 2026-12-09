@@ -1227,6 +1227,18 @@
 | 2026/12/5  |          hxxps://haiwangapps-pc[.]com           |   **仿冒海王出海、传播病毒**    |                           同 1213                            |                            无                            | 1216 |
 | 2026/12/5  |          hxxps://io-haiwangapps[.]com           |   **仿冒海王出海、传播病毒**    |                           同 1213                            |                            无                            | 1217 |
 | 2026/12/5  |             hxxps://haiwangg[.]com              |   **仿冒海王出海、传播病毒**    | hxxps://aisizhushouaisl[.]oss-cn-hongkong[.]aliyuncs[.]com/haiwangchuhaimis-winx64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093563) | 1218 |
+| 2026/12/5  |         hxxps://haiwangapps[.]com[.]cn          |   **仿冒海王出海、传播病毒**    |                           同 1218                            |                            无                            | 1219 |
+| 2026/12/5  |         hxxps://haiwangshcrm[.]com[.]cn         |   **仿冒海王出海、传播病毒**    | hxxps://asd123456-1511914515[.]cos[.]ap-shanghai[.]myqcloud[.]com/winx64-HiawanGchuXia_x188[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093561) | 1220 |
+| 2026/12/5  |        hxxps://haiwanappgcrm[.]com[.]cn         |   **仿冒海王出海、传播病毒**    |                           同 1220                            |                            无                            | 1221 |
+| 2026/12/5  |         hxxps://www[.]haiwangapps[.]com         |   **仿冒海王出海、传播病毒**    | hxxps://www[.]haiwangapps[.]com/assets/download/haiwangchuhaix64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4093565) | 1222 |
+| 2026/12/7  |            hxxps://yiwwer[.]com[.]cn            |    **仿冒易歪歪、传播病毒**     | hxxps://2026eww[.]oss-cn-hongkong[.]aliyuncs[.]com/eww-setupx64-1[.]3[.]6[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4115465) | 1223 |
+| 2026/12/7  |       hxxps://devices[.]eyy255[.]com[.]cn       |    **仿冒易歪歪、传播病毒**     |       (随机跳转) hxxps://2008web[.]eyy250-app[.]com 等       |                            无                            | 1224 |
+| 2026/12/7  |       hxxps://2008web[.]eyy250-app[.]com        |    **仿冒易歪歪、传播病毒**     |                       有，载荷提取失败                       |                            无                            | 1225 |
+| 2026/12/7  |       hxxps://2569web[.]eyy250-app[.]com        |    **仿冒易歪歪、传播病毒**     |  同 1225，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1226 |
+| 2026/12/7  |               hxxps://vveyy[.]cn                |    **仿冒易歪歪、传播病毒**     | hxxps://guanfangapp[.]oss-ap-southeast-1[.]aliyuncs[.]com/Yiwaiwai%20Build%20Version%20132[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4114766) | 1227 |
+| 2026/12/7  |              hxxps://eyy520[.]com               |    **仿冒易歪歪、传播病毒**     | hxxps://win-download[.]org/Yiwaiwai%20Pro%20Version144[.]exe_2RJhj[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4114768) | 1228 |
+| 2026/12/7  |               hxxps://eyyweb[.]cn               |    **仿冒易歪歪、传播病毒**     | hxxps://guanwang1688[.]oss-ap-southeast-1[.]aliyuncs[.]com/Yiwaiwai%20BuilF[.]1[.]1[.]1[.]7[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4114767) | 1229 |
+| 2026/12/7  |              hxxps://cn-eyy[.]com               |    **仿冒易歪歪、传播病毒**     | hxxps://dowelamsla-vica15789[.]oss-cn-hongkong[.]aliyuncs[.]com/XA_eyyskotp_nx1249_2[.]6[.]8[.]zip |                            无                            | 1230 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
