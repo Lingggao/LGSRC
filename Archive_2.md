@@ -1257,6 +1257,9 @@
 | 2026/12/9  |         hxxps://kuaimiaonuyt[.]com[.]cn         |    **借助 VPN 工具传播病毒**    | hxxps://pub-8c944cde37db4a589e86137d049091b0[.]r2[.]dev/Aliyrne-s3/Lmynrewb/Kuaimiao-win10x64-9[.]80[.]74[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4174740) | 1246 |
 | 2026/12/9  |        hxxps://www[.]kuaiwin[.]com[.]cn         |    **借助 VPN 工具传播病毒**    | hxxps://sooyun-hongkong[.]com[.]cn/donwnload/kuaimiao[.]zip  | [URLhaus Database](https://urlhaus.abuse.ch/url/4174744) | 1247 |
 | 2026/12/9  |              hxxps://kuiamio[.]com              |    **借助 VPN 工具传播病毒**    |  hxxps://webdoubao[.]com/HH/ClashVpn_20261208_004711[.]zip   |                            无                            | 1248 |
+| 2026/12/9  |          hxxps://kuaimiaoyp[.]com[.]cn          |    **借助 VPN 工具传播病毒**    | hxxps://kuaimiao1111[.]oss-cn-hongkong[.]aliyuncs[.]com/KuaiMiao-Setup3[.]16[.]zip |                            无                            | 1249 |
+| 2026/12/9  |           hxxps://kuaimino[.]com[.]cn           |    **借助 VPN 工具传播病毒**    |                       有，载荷提取失败                       |                            无                            | 1250 |
+| 2026/12/10 |            hxxps://quiczq[.]com[.]cn            | **借助 VPN (QuickQ) 传播病毒**  |  hxxps://www[.]xedlpjs[.]cn/QuickQ_x64_Setup_6[.]015[.]zip   | [URLhaus Database](https://urlhaus.abuse.ch/url/4184031) | 1251 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---

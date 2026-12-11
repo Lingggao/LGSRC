@@ -58,9 +58,9 @@
 
 ## 数据
 
-&emsp;&emsp;上次更新时间：2026 年 12 月 11 日 3:00 (GMT+8)
+&emsp;&emsp;上次更新时间：2026 年 12 月 12 日 1:00 (GMT+8)
 
-&emsp;&emsp;**截至 2026 年 12 月 11 日，本中心已打击计算机病毒 / 恶意软件 2,129 个、恶意网站 1,268 个，累计为潜在受害者规避经济损失约 9,048,250 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
+&emsp;&emsp;**截至 2026 年 12 月 12 日，本中心已打击计算机病毒 / 恶意软件 2,129 个、恶意网站 1,271 个，累计为潜在受害者规避经济损失约 9,048,250 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
 
 &emsp;&emsp;在对抗网络犯罪的崇高事业中，本中心仅承担了少量协调类工作。**恶意载荷从发现到清除，离不开国家有关部门、安全社区与研究员、杀毒软件厂商及威胁情报提供商的共同努力**。在此，谨向他们致以诚挚谢意。
 
@@ -114,29 +114,29 @@
 >
 > &emsp;为确保安全，网站地址将用 “hxxps://” 与 “[.]” 进行替换。**切勿尝试访问表格中列出的任何网址**。
 
-|    日期    |                URL                 |              类别              |                           有效载荷                           |                         URLhaus                          | 编号 |
-| :--------: | :--------------------------------: | :----------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :--: |
-| 2026/12/9  |   hxxps://kuaimiaoyp[.]com[.]cn    |   **借助 VPN 工具传播病毒**    | hxxps://kuaimiao1111[.]oss-cn-hongkong[.]aliyuncs[.]com/KuaiMiao-Setup3[.]16[.]zip |                            无                            | 1249 |
-| 2026/12/9  |    hxxps://kuaimino[.]com[.]cn     |   **借助 VPN 工具传播病毒**    |                       有，载荷提取失败                       |                            无                            | 1250 |
-| 2026/12/10 |     hxxps://quiczq[.]com[.]cn      | **借助 VPN (QuickQ) 传播病毒** |  hxxps://www[.]xedlpjs[.]cn/QuickQ_x64_Setup_6[.]015[.]zip   | [URLhaus Database](https://urlhaus.abuse.ch/url/4184031) | 1251 |
-| 2026/12/10 | hxxps://www[.]quickqpin[.]com[.]cn | **借助 VPN (QuickQ) 传播病毒** |                           同 1251                            |                            无                            | 1252 |
-| 2026/12/10 |      hxxps://quickqeasy[.]com      | **借助 VPN (QuickQ) 传播病毒** |                           同 1251                            |                            无                            | 1253 |
-| 2026/12/10 |        hxxps://qwickq[.]org        | **借助 VPN (QuickQ) 传播病毒** |                           同 1251                            |                            无                            | 1254 |
-| 2026/12/10 |        hxxps://quivkq[.]com        | **借助 VPN (QuickQ) 传播病毒** |       (随机跳转) hxxps://2912web[.]cdn-quickq[.]com 等       |                            无                            | 1255 |
-| 2026/12/10 | hxxps://2912web[.]cdn-quickq[.]com | **借助 VPN (QuickQ) 传播病毒** | hxxps://quicaqx64[.]oss-ap-southeast-1[.]aliyuncs[.]com/quickq_win_zz68[.]1[.]zip |                            无                            | 1256 |
-| 2026/12/10 | hxxps://2798web[.]cdn-quickq[.]com | **借助 VPN (QuickQ) 传播病毒** |  同 1256，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1257 |
-| 2026/12/10 |    hxxps://quickqwap[.]com[.]cn    | **借助 VPN (QuickQ) 传播病毒** |  同 1256，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1258 |
-| 2026/12/10 |      hxxps://quickq[.]mobile       | **借助 VPN (QuickQ) 传播病毒** | hxxps://quickqxx64[.]oss-cn-chengdu[.]aliyuncs[.]com/quickq_win_68[.]1[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184113) | 1259 |
-| 2026/12/10 |        hxxps://quickq[.]vin        | **借助 VPN (QuickQ) 传播病毒** |                           同 1259                            |                            无                            | 1260 |
-| 2026/12/10 |       hxxps://quickq[.]forum       | **借助 VPN (QuickQ) 传播病毒** |                           同 1259                            |                            无                            | 1261 |
-| 2026/12/10 |    hxxps://quickicq[.]com[.]cn     | **借助 VPN (QuickQ) 传播病毒** |                           同 1259                            |                            无                            | 1262 |
-| 2026/12/10 |        hxxps://quickq[.]st         | **借助 VPN (QuickQ) 传播病毒** | hxxps://cloud-quick[.]link/download/1a8119efe13020f3/QuickQ[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184121) | 1263 |
-| 2026/12/10 |    hxxps://quickq-mi[.]com[.]cn    | **借助 VPN (QuickQ) 传播病毒** |     hxxps://quiclkq[.]com/win64-Quickq[.]1[.]2[.]6[.]zip     | [URLhaus Database](https://urlhaus.abuse.ch/url/4184128) | 1264 |
-| 2026/12/10 |        hxxps://qwickq[.]com        | **借助 VPN (QuickQ) 传播病毒** |                           同 1264                            |                            无                            | 1265 |
-| 2026/12/10 |     hxxps://qiuckp[.]com[.]cn      | **借助 VPN (QuickQ) 传播病毒** |                           同 1264                            |                            无                            | 1266 |
-| 2026/12/10 |      hxxps://quickqcar[.]com       | **借助 VPN (QuickQ) 传播病毒** | hxxps://2qqqqq[.]oss-cn-hongkong[.]aliyuncs[.]com/win32-quickq[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184124) | 1267 |
-| 2026/12/10 | hxxps://www[.]quickqoao[.]com[.]cn | **借助 VPN (QuickQ) 传播病毒** | hxxps://1117kkllj[.]oss-cn-hongkong[.]aliyuncs[.]com/win32-qulckq1[.]2[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184125) | 1268 |
-|   ——————   |        ————————————————————        |        ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
+|    日期    |                 URL                  |              类别              |                           有效载荷                           |                         URLhaus                          | 编号 |
+| :--------: | :----------------------------------: | :----------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :--: |
+| 2026/12/10 |  hxxps://www[.]quickqpin[.]com[.]cn  | **借助 VPN (QuickQ) 传播病毒** |                           同 1251                            |                            无                            | 1252 |
+| 2026/12/10 |       hxxps://quickqeasy[.]com       | **借助 VPN (QuickQ) 传播病毒** |                           同 1251                            |                            无                            | 1253 |
+| 2026/12/10 |         hxxps://qwickq[.]org         | **借助 VPN (QuickQ) 传播病毒** |                           同 1251                            |                            无                            | 1254 |
+| 2026/12/10 |         hxxps://quivkq[.]com         | **借助 VPN (QuickQ) 传播病毒** |       (随机跳转) hxxps://2912web[.]cdn-quickq[.]com 等       |                            无                            | 1255 |
+| 2026/12/10 |  hxxps://2912web[.]cdn-quickq[.]com  | **借助 VPN (QuickQ) 传播病毒** | hxxps://quicaqx64[.]oss-ap-southeast-1[.]aliyuncs[.]com/quickq_win_zz68[.]1[.]zip |                            无                            | 1256 |
+| 2026/12/10 |  hxxps://2798web[.]cdn-quickq[.]com  | **借助 VPN (QuickQ) 传播病毒** |  同 1256，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1257 |
+| 2026/12/10 |     hxxps://quickqwap[.]com[.]cn     | **借助 VPN (QuickQ) 传播病毒** |  同 1256，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1258 |
+| 2026/12/10 |       hxxps://quickq[.]mobile        | **借助 VPN (QuickQ) 传播病毒** | hxxps://quickqxx64[.]oss-cn-chengdu[.]aliyuncs[.]com/quickq_win_68[.]1[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184113) | 1259 |
+| 2026/12/10 |         hxxps://quickq[.]vin         | **借助 VPN (QuickQ) 传播病毒** |                           同 1259                            |                            无                            | 1260 |
+| 2026/12/10 |        hxxps://quickq[.]forum        | **借助 VPN (QuickQ) 传播病毒** |                           同 1259                            |                            无                            | 1261 |
+| 2026/12/10 |     hxxps://quickicq[.]com[.]cn      | **借助 VPN (QuickQ) 传播病毒** |                           同 1259                            |                            无                            | 1262 |
+| 2026/12/10 |         hxxps://quickq[.]st          | **借助 VPN (QuickQ) 传播病毒** | hxxps://cloud-quick[.]link/download/1a8119efe13020f3/QuickQ[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184121) | 1263 |
+| 2026/12/10 |     hxxps://quickq-mi[.]com[.]cn     | **借助 VPN (QuickQ) 传播病毒** |     hxxps://quiclkq[.]com/win64-Quickq[.]1[.]2[.]6[.]zip     | [URLhaus Database](https://urlhaus.abuse.ch/url/4184128) | 1264 |
+| 2026/12/10 |         hxxps://qwickq[.]com         | **借助 VPN (QuickQ) 传播病毒** |                           同 1264                            |                            无                            | 1265 |
+| 2026/12/10 |      hxxps://qiuckp[.]com[.]cn       | **借助 VPN (QuickQ) 传播病毒** |                           同 1264                            |                            无                            | 1266 |
+| 2026/12/10 |       hxxps://quickqcar[.]com        | **借助 VPN (QuickQ) 传播病毒** | hxxps://2qqqqq[.]oss-cn-hongkong[.]aliyuncs[.]com/win32-quickq[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184124) | 1267 |
+| 2026/12/10 |  hxxps://www[.]quickqoao[.]com[.]cn  | **借助 VPN (QuickQ) 传播病毒** | hxxps://1117kkllj[.]oss-cn-hongkong[.]aliyuncs[.]com/win32-qulckq1[.]2[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184125) | 1268 |
+| 2026/12/11 |      hxxps://k(不予展示)0[.]cc       |    **色情类违法和不良信息**    |       (网络违法犯罪信息举报网站) J2026121122113900593        |                            无                            | 1269 |
+| 2026/12/11 |   hxxps://ta(不予展示)ec[.]top/···   |    **色情类违法和不良信息**    |       (网络违法犯罪信息举报网站) J2026121122113900593        |                            无                            | 1270 |
+| 2026/12/11 | hxxps://12(不予展示)56[.]w···6[.]top |    **色情类违法和不良信息**    |       (网络违法犯罪信息举报网站) J2026121122113900593        |                            无                            | 1271 |
+|   ——————   |         ————————————————————         |        ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 > [!NOTE]
 >
@@ -160,7 +160,7 @@
 
 &emsp;&emsp;[《**常被 “银狐” 犯罪团伙仿冒的软件列表及注意事项**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/List.md) (已收录 113 款软件)
 
-&emsp;&emsp;[《**“银狐” 威胁动态：官方及网络安全企业文章汇编**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/SilverFox_Articles.md) (已收录 56 篇文章)
+&emsp;&emsp;[《**“银狐” 威胁动态：官方及网络安全企业文章汇编**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/SilverFox_Articles.md) (已收录 57 篇文章)
 
 &emsp;&emsp;**银狐 IOC 情报合集**：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 2,786 项情报，实时更新)
 

@@ -9,6 +9,11 @@
 
 ### 文章
 
+[057]  
+《[**代表性解决方案！启明星辰“银狐”防御方案，构筑产业化攻击一站式防线**](https://mp.weixin.qq.com/s/uUfBZ3kaxin1ms1aUzZ_Ng)》  
+**启明星辰集团 (启明星辰信息技术集团股份有限公司)**，2026 年 12 月  
+网址：[https://mp.weixin.qq.com/s/uUfBZ3kaxin1ms1aUzZ_Ng](https://mp.weixin.qq.com/s/uUfBZ3kaxin1ms1aUzZ_Ng)
+
 [056]  
 《[**关于“银狐”木马“灰鹦（G04）”团伙攻击态势深入分析报告**](https://mp.weixin.qq.com/s/zQjBIDTE42JZ2yB-IX5nRA)》  
 **国家计算机网络应急技术处理协调中心**，2026 年 12 月  
