@@ -58,9 +58,9 @@
 
 ## 数据
 
-&emsp;&emsp;上次更新时间：2026 年 12 月 12 日 5:00 (GMT+8)
+&emsp;&emsp;上次更新时间：2026 年 12 月 12 日 20:00 (GMT+8)
 
-&emsp;&emsp;**截至 2026 年 12 月 12 日，本中心已打击计算机病毒 / 恶意软件 2,131 个、恶意网站 1,272 个，累计为潜在受害者规避经济损失约 9,056,750 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
+&emsp;&emsp;**截至 2026 年 12 月 12 日，本中心已打击计算机病毒 / 恶意软件 2,133 个、恶意网站 1,272 个，累计为潜在受害者规避经济损失约 9,065,250 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
 
 &emsp;&emsp;在对抗网络犯罪的崇高事业中，本中心仅承担了少量协调类工作。**恶意载荷从发现到清除，离不开国家有关部门、安全社区与研究员、杀毒软件厂商及威胁情报提供商的共同努力**。在此，谨向他们致以诚挚谢意。
 
@@ -80,8 +80,6 @@
 
 |    日期    |          文件名          |          检测           |                            SHA256                            |             Internal ID              |                          VirusTotal                          |                        MalwareBazaar                         | 编号 |
 | :--------: | :----------------------: | :---------------------: | :----------------------------------------------------------: | :----------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :--: |
-| 2026/12/7  |  Yiwaiwai Pro···144.exe  |  **银狐 (SilverFox)**   | 9d541cae3234a7d646f0a09caab322f0cee73db18e40e25dbc53473f7ddb8c9e | c4d634d9-9dfe-40c0-af18-f777760f62ca | [VirusTotal](https://www.virustotal.com/gui/file/9d541cae3234a7d646f0a09caab322f0cee73db18e40e25dbc53473f7ddb8c9e) (7) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/9d541cae3234a7d646f0a09caab322f0cee73db18e40e25dbc53473f7ddb8c9e) | 2112 |
-| 2026/12/8  |   AJz_hellgpMaj···.exe   |  **银狐 (SilverFox)**   | cf5a2e0eab109308be4d4574806c11cf4b1ae940e5d7d6d2f9ee1691ca584e54 | b9bea855-b83e-4e8f-9373-8c4bd83d202b | [VirusTotal](https://www.virustotal.com/gui/file/cf5a2e0eab109308be4d4574806c11cf4b1ae940e5d7d6d2f9ee1691ca584e54) (2) |                              无                              | 2113 |
 | 2026/12/8  | Hello-GPT_1.4.77···.exe  | **银狐 (SilverFox.sa)** | 7754b573e8e55354e5618a058222bd8cb26a25ea88ab1ff52b98bdf53689f324 | efab5fb0-c371-407b-bc30-6c7cb5340126 | [VirusTotal](https://www.virustotal.com/gui/file/7754b573e8e55354e5618a058222bd8cb26a25ea88ab1ff52b98bdf53689f324) (5) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/7754b573e8e55354e5618a058222bd8cb26a25ea88ab1ff52b98bdf53689f324) | 2114 |
 | 2026/12/8  |      Hello-win.exe       |  **银狐 (SilverFox)**   | 1079d17f8873eba9de86f7fdd0731ff33eacf0e996cf80aa2ae60a380ae74b83 | f8f33c58-2d3d-484d-8079-8aae7d194700 | [VirusTotal](https://www.virustotal.com/gui/file/1079d17f8873eba9de86f7fdd0731ff33eacf0e996cf80aa2ae60a380ae74b83) (8) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/1079d17f8873eba9de86f7fdd0731ff33eacf0e996cf80aa2ae60a380ae74b83) | 2115 |
 | 2026/12/8  |     Instrasllrap.exe     | **银狐 (SilverFox.sj)** | 7b397ebbfbedb4755484159674c4abcabac77b27c9b4a884dbd69fe26c03f0e9 | 6ed99595-0995-48eb-9c6f-c92b386a676e | [VirusTotal](https://www.virustotal.com/gui/file/7b397ebbfbedb4755484159674c4abcabac77b27c9b4a884dbd69fe26c03f0e9) (35) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/7b397ebbfbedb4755484159674c4abcabac77b27c9b4a884dbd69fe26c03f0e9) | 2116 |
@@ -100,6 +98,8 @@
 | 2026/12/10 |  win64-Quickq.1.2.6.exe  |  **银狐 (SilverFox)**   | b9451c596d7898f079878b191e802039cce1a5f165f80b6b9df920bc22028c16 | 2fd72c12-dd2b-4d16-a0a8-ce91ac52f570 | [VirusTotal](https://www.virustotal.com/gui/file/b9451c596d7898f079878b191e802039cce1a5f165f80b6b9df920bc22028c16) (9) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/b9451c596d7898f079878b191e802039cce1a5f165f80b6b9df920bc22028c16) | 2129 |
 | 2026/12/12 |     123pan_3.3.3.exe     |    **UTG-Q-021 APT**    | 9b4c180eaa6f58b77fbb78632261fe1aab3f6b2d8d9b3ac9e137e69db09ed115 | 9fe9051c-97b0-46df-9e10-b9e663d493ea | [VirusTotal](https://www.virustotal.com/gui/file/9b4c180eaa6f58b77fbb78632261fe1aab3f6b2d8d9b3ac9e137e69db09ed115) (1) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/9b4c180eaa6f58b77fbb78632261fe1aab3f6b2d8d9b3ac9e137e69db09ed115) | 2130 |
 | 2026/12/12 |       applogrs.dll       |    **UTG-Q-021 APT**    | 0bf136920560834000c8d33cb39a73cd9b9acc1955284d6fe12988cdc208d27d | a90558ca-f679-4c31-a92a-b781ad2206c4 | [VirusTotal](https://www.virustotal.com/gui/file/0bf136920560834000c8d33cb39a73cd9b9acc1955284d6fe12988cdc208d27d) (6) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/0bf136920560834000c8d33cb39a73cd9b9acc1955284d6fe12988cdc208d27d) | 2131 |
+| 2026/12/12 |     123pan_3.3.2.exe     |    **UTG-Q-021 APT**    | fd773450deb29705cd99f4810d913f406daed36f582590aa51021ce326747935 | 5616e41b-bdf6-485e-b486-358c89bbfb44 | [VirusTotal](https://www.virustotal.com/gui/file/fd773450deb29705cd99f4810d913f406daed36f582590aa51021ce326747935) (3) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/fd773450deb29705cd99f4810d913f406daed36f582590aa51021ce326747935) | 2132 |
+| 2026/12/12 |    123pan_updater.exe    |    **UTG-Q-021 APT**    | 78e5efa6cdfce19b7ee5e81f827db7b9e02e0eed6e3f9a77c116cf1e3abf0f11 | 41f21996-039a-4bad-9900-7aec42bb09d6 | [VirusTotal](https://www.virustotal.com/gui/file/78e5efa6cdfce19b7ee5e81f827db7b9e02e0eed6e3f9a77c116cf1e3abf0f11) (4) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/78e5efa6cdfce19b7ee5e81f827db7b9e02e0eed6e3f9a77c116cf1e3abf0f11) | 2133 |
 |   ——————   |       ————————————       |      ————————————       |             ———————————————————————————————————              |         ————————————————————         |                           ————————                           |                         ————————————                         | ———  |
 
 > [!NOTE]
@@ -135,7 +135,7 @@
 | 2026/12/11 |      hxxps://k(不予展示)0[.]cc       |    **色情类违法和不良信息**    |       (网络违法犯罪信息举报网站) J2026121122113900593        |                            无                            | 1269 |
 | 2026/12/11 |   hxxps://ta(不予展示)ec[.]top/···   |    **色情类违法和不良信息**    |       (网络违法犯罪信息举报网站) J2026121122113900593        |                            无                            | 1270 |
 | 2026/12/11 | hxxps://12(不予展示)56[.]w···6[.]top |    **色情类违法和不良信息**    |       (网络违法犯罪信息举报网站) J2026121122113900593        |                            无                            | 1271 |
-| 2026/12/12 |    hxxps://dash[.]mpf-ssd[.]space    | **多应用供应链投毒事件、APT**  |     hxxps://dash[.]mpf-ssd[.]space/adocjdahfuiheoidnfjs      |                            无                            | 1272 |
+| 2026/12/12 |    hxxps://dash[.]mpf-ssd[.]space    | **多应用供应链投毒事件、APT**  |     hxxps://dash[.]mpf-ssd[.]space/adocjdahfuiheoidnfjs      | [URLhaus Database](https://urlhaus.abuse.ch/url/4185643) | 1272 |
 |   ——————   |         ————————————————————         |        ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 > [!NOTE]
