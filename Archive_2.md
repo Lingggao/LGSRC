@@ -1261,6 +1261,7 @@
 | 2026/12/9  |           hxxps://kuaimino[.]com[.]cn           |    **借助 VPN 工具传播病毒**    |                       有，载荷提取失败                       |                            无                            | 1250 |
 | 2026/12/10 |            hxxps://quiczq[.]com[.]cn            | **借助 VPN (QuickQ) 传播病毒**  |  hxxps://www[.]xedlpjs[.]cn/QuickQ_x64_Setup_6[.]015[.]zip   | [URLhaus Database](https://urlhaus.abuse.ch/url/4184031) | 1251 |
 | 2026/12/10 |       hxxps://www[.]quickqpin[.]com[.]cn        | **借助 VPN (QuickQ) 传播病毒**  |                           同 1251                            |                            无                            | 1252 |
+| 2026/12/10 |            hxxps://quickqeasy[.]com             | **借助 VPN (QuickQ) 传播病毒**  |                           同 1251                            |                            无                            | 1253 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
