@@ -58,9 +58,9 @@
 
 ## 数据
 
-&emsp;&emsp;上次更新时间：2026 年 12 月 15 日 7:00 (GMT+8)
+&emsp;&emsp;上次更新时间：2026 年 12 月 15 日 12:00 (GMT+8)
 
-&emsp;&emsp;**截至 2026 年 12 月 15 日，本中心已打击计算机病毒 / 恶意软件 2,141 个、恶意网站 1,279 个，累计为潜在受害者规避经济损失约 9,099,250 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
+&emsp;&emsp;**截至 2026 年 12 月 15 日，本中心已打击计算机病毒 / 恶意软件 2,142 个、恶意网站 1,279 个，累计为潜在受害者规避经济损失约 9,103,500 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
 
 &emsp;&emsp;在对抗网络犯罪的崇高事业中，本中心仅承担了少量协调类工作。**恶意载荷从发现到清除，离不开国家有关部门、安全社区与研究员、杀毒软件厂商及威胁情报提供商的共同努力**。在此，谨向他们致以诚挚谢意。
 
@@ -80,7 +80,6 @@
 
 |    日期    |          文件名          |          检测           |                            SHA256                            |             Internal ID              |                          VirusTotal                          |                        MalwareBazaar                         | 编号 |
 | :--------: | :----------------------: | :---------------------: | :----------------------------------------------------------: | :----------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :--: |
-| 2026/12/9  |  quickq_win_zz68.1.exe   |  **银狐 (SilverFox)**   | 92e0f8dbda8593b12c36946cab0a0c241135b1bad7e1a6479b42c92635dd281e | bec4227e-1cdf-416e-be3f-1994168b61b3 | [VirusTotal](https://www.virustotal.com/gui/file/92e0f8dbda8593b12c36946cab0a0c241135b1bad7e1a6479b42c92635dd281e) (10) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/92e0f8dbda8593b12c36946cab0a0c241135b1bad7e1a6479b42c92635dd281e) | 2122 |
 | 2026/12/10 |        QuickQ.exe        |  **银狐 (SilverFox)**   | 9537843e4b9390f13d30615cdfd5feb8c209524c4553db98e94f4ef3e8b6e6aa | 913554e5-704b-4478-9120-0ce54a75a6a9 | [VirusTotal](https://www.virustotal.com/gui/file/9537843e4b9390f13d30615cdfd5feb8c209524c4553db98e94f4ef3e8b6e6aa) (10) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/9537843e4b9390f13d30615cdfd5feb8c209524c4553db98e94f4ef3e8b6e6aa) | 2123 |
 | 2026/12/10 |   quickq_win_68.1.exe    |  **银狐 (SilverFox)**   | 0cf908e2edb926b7172622f398c9e5abd386ca52ad81080408d2ea0634fe707f | bdb73ddf-9a80-47ed-82f4-19649f1d0050 | [VirusTotal](https://www.virustotal.com/gui/file/0cf908e2edb926b7172622f398c9e5abd386ca52ad81080408d2ea0634fe707f) (9) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/0cf908e2edb926b7172622f398c9e5abd386ca52ad81080408d2ea0634fe707f) | 2124 |
 | 2026/12/10 |  quickq_win_zz68.1.exe   |  **银狐 (SilverFox)**   | 071353a5266357c7ee4339c6c5f2e7b3d9b3ed86c933140919b8a77726abb81d | 93173d6a-fe26-4a8d-8395-d7c62b2c14db | [VirusTotal](https://www.virustotal.com/gui/file/071353a5266357c7ee4339c6c5f2e7b3d9b3ed86c933140919b8a77726abb81d) (11) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/071353a5266357c7ee4339c6c5f2e7b3d9b3ed86c933140919b8a77726abb81d) | 2125 |
@@ -100,6 +99,7 @@
 | 2026/12/15 |       lgqumham.exe       |  **银狐 (SilverFox)**   | aa651f17e3ce72397a21c9ef196b71962c50bc0c413b5ace6104129c2454ee3d | 2a498ad5-388f-4946-a8cd-04658facb3fc | [VirusTotal](https://www.virustotal.com/gui/file/aa651f17e3ce72397a21c9ef196b71962c50bc0c413b5ace6104129c2454ee3d) (8) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/aa651f17e3ce72397a21c9ef196b71962c50bc0c413b5ace6104129c2454ee3d) | 2139 |
 | 2026/12/15 | SodaMusic-v2.2.1···.exe  |  **银狐 (SilverFox)**   | 87ba6a76c73e2fafe7caa1d536840c390bedf8f7420127d13a581b2fcc948bec | ee0dde17-2ac6-463f-b428-a66564d18933 | [VirusTotal](https://www.virustotal.com/gui/file/87ba6a76c73e2fafe7caa1d536840c390bedf8f7420127d13a581b2fcc948bec) (17) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/87ba6a76c73e2fafe7caa1d536840c390bedf8f7420127d13a581b2fcc948bec) | 2140 |
 | 2026/12/15 | 贝芝实业电子专用发票.exe |  **银狐 (SilverFox)**   | cbb0ed5bd9665d4ec641a49f487d61a00e6693e7fc44cadaebd70e3d8ea61abf | b7e46e8d-f8be-44d1-9df1-240e9dd80616 | [VirusTotal](https://www.virustotal.com/gui/file/cbb0ed5bd9665d4ec641a49f487d61a00e6693e7fc44cadaebd70e3d8ea61abf) (30) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/cbb0ed5bd9665d4ec641a49f487d61a00e6693e7fc44cadaebd70e3d8ea61abf) | 2141 |
+| 2026/12/15 |  DeepSeek Installe.exe   |  **银狐 (SilverFox)**   | a52dab060f34027e44c9198f6780af10cfa4f99183dc1595a23022eb7df1875c | 4377b759-3e75-4b8e-a20a-9a9963617962 | [VirusTotal](https://www.virustotal.com/gui/file/a52dab060f34027e44c9198f6780af10cfa4f99183dc1595a23022eb7df1875c) (7) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/a52dab060f34027e44c9198f6780af10cfa4f99183dc1595a23022eb7df1875c) | 2142 |
 |   ——————   |       ————————————       |      ————————————       |             ———————————————————————————————————              |         ————————————————————         |                           ————————                           |                         ————————————                         | ———  |
 
 > [!NOTE]
@@ -162,7 +162,7 @@
 
 &emsp;&emsp;[《**“银狐” 威胁动态：官方及网络安全企业文章汇编**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/SilverFox_Articles.md) (已收录 57 篇文章)
 
-&emsp;&emsp;**银狐 IOC 情报合集**：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 2,810 项情报，实时更新)
+&emsp;&emsp;**银狐 IOC 情报合集**：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 2,812 项情报，实时更新)
 
 ## 人工智能 (AI)
 
