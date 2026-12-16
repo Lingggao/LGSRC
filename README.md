@@ -58,9 +58,9 @@
 
 ## 数据
 
-&emsp;&emsp;上次更新时间：2026 年 12 月 15 日 21:00 (GMT+8)
+&emsp;&emsp;上次更新时间：2026 年 12 月 17 日 7:00 (GMT+8)
 
-&emsp;&emsp;**截至 2026 年 12 月 15 日，本中心已打击计算机病毒 / 恶意软件 2,144 个、恶意网站 1,279 个，累计为潜在受害者规避经济损失约 9,112,000 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
+&emsp;&emsp;**截至 2026 年 12 月 17 日，本中心已打击计算机病毒 / 恶意软件 2,149 个、恶意网站 1,285 个，累计为潜在受害者规避经济损失约 9,133,250 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
 
 &emsp;&emsp;在对抗网络犯罪的崇高事业中，本中心仅承担了少量协调类工作。**恶意载荷从发现到清除，离不开国家有关部门、安全社区与研究员、杀毒软件厂商及威胁情报提供商的共同努力**。在此，谨向他们致以诚挚谢意。
 
@@ -80,11 +80,6 @@
 
 |    日期    |          文件名          |          检测           |                            SHA256                            |             Internal ID              |                          VirusTotal                          |                        MalwareBazaar                         | 编号 |
 | :--------: | :----------------------: | :---------------------: | :----------------------------------------------------------: | :----------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :--: |
-| 2026/12/10 |  quickq_win_zz68.1.exe   |  **银狐 (SilverFox)**   | 071353a5266357c7ee4339c6c5f2e7b3d9b3ed86c933140919b8a77726abb81d | 93173d6a-fe26-4a8d-8395-d7c62b2c14db | [VirusTotal](https://www.virustotal.com/gui/file/071353a5266357c7ee4339c6c5f2e7b3d9b3ed86c933140919b8a77726abb81d) (11) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/071353a5266357c7ee4339c6c5f2e7b3d9b3ed86c933140919b8a77726abb81d) | 2125 |
-| 2026/12/10 |  QuickQ_x64···6.015.exe  |  **银狐 (SilverFox)**   | 2c634609e8c1d9e955cabb5ca453500aa7308dffb1d2ffb40d6fa652d313931b | 6cad5583-7a11-4686-b2b4-dc8821cc8762 | [VirusTotal](https://www.virustotal.com/gui/file/2c634609e8c1d9e955cabb5ca453500aa7308dffb1d2ffb40d6fa652d313931b) (9) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/2c634609e8c1d9e955cabb5ca453500aa7308dffb1d2ffb40d6fa652d313931b) | 2126 |
-| 2026/12/10 |     win32-quickq.exe     |  **银狐 (SilverFox)**   | 45e2e1a27fe7f659478e43bc26310b74137e50288b2e2242b1808083de1f4040 | b697a9af-126f-4379-aba7-d61bfd04ddaa | [VirusTotal](https://www.virustotal.com/gui/file/45e2e1a27fe7f659478e43bc26310b74137e50288b2e2242b1808083de1f4040) (8) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/45e2e1a27fe7f659478e43bc26310b74137e50288b2e2242b1808083de1f4040) | 2127 |
-| 2026/12/10 |   win32-qulckq1.2.exe    |  **银狐 (SilverFox)**   | 54b2f16db244125aefc217fd2f7caa3f59d0b69ee4ee5aca4ec651d77b7a8b24 | e93eaf84-0343-40c7-acdf-2d39a5cdf1a5 | [VirusTotal](https://www.virustotal.com/gui/file/54b2f16db244125aefc217fd2f7caa3f59d0b69ee4ee5aca4ec651d77b7a8b24) (0) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/54b2f16db244125aefc217fd2f7caa3f59d0b69ee4ee5aca4ec651d77b7a8b24) | 2128 |
-| 2026/12/10 |  win64-Quickq.1.2.6.exe  |  **银狐 (SilverFox)**   | b9451c596d7898f079878b191e802039cce1a5f165f80b6b9df920bc22028c16 | 2fd72c12-dd2b-4d16-a0a8-ce91ac52f570 | [VirusTotal](https://www.virustotal.com/gui/file/b9451c596d7898f079878b191e802039cce1a5f165f80b6b9df920bc22028c16) (9) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/b9451c596d7898f079878b191e802039cce1a5f165f80b6b9df920bc22028c16) | 2129 |
 | 2026/12/12 |     123pan_3.3.3.exe     |    **UTG-Q-021 APT**    | 9b4c180eaa6f58b77fbb78632261fe1aab3f6b2d8d9b3ac9e137e69db09ed115 | 9fe9051c-97b0-46df-9e10-b9e663d493ea | [VirusTotal](https://www.virustotal.com/gui/file/9b4c180eaa6f58b77fbb78632261fe1aab3f6b2d8d9b3ac9e137e69db09ed115) (1) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/9b4c180eaa6f58b77fbb78632261fe1aab3f6b2d8d9b3ac9e137e69db09ed115) | 2130 |
 | 2026/12/12 |       applogrs.dll       |    **UTG-Q-021 APT**    | 0bf136920560834000c8d33cb39a73cd9b9acc1955284d6fe12988cdc208d27d | a90558ca-f679-4c31-a92a-b781ad2206c4 | [VirusTotal](https://www.virustotal.com/gui/file/0bf136920560834000c8d33cb39a73cd9b9acc1955284d6fe12988cdc208d27d) (6) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/0bf136920560834000c8d33cb39a73cd9b9acc1955284d6fe12988cdc208d27d) | 2131 |
 | 2026/12/12 |     123pan_3.3.2.exe     |    **UTG-Q-021 APT**    | fd773450deb29705cd99f4810d913f406daed36f582590aa51021ce326747935 | 5616e41b-bdf6-485e-b486-358c89bbfb44 | [VirusTotal](https://www.virustotal.com/gui/file/fd773450deb29705cd99f4810d913f406daed36f582590aa51021ce326747935) (3) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/fd773450deb29705cd99f4810d913f406daed36f582590aa51021ce326747935) | 2132 |
@@ -100,6 +95,11 @@
 | 2026/12/15 |  DeepSeek Installe.exe   |  **银狐 (SilverFox)**   | a52dab060f34027e44c9198f6780af10cfa4f99183dc1595a23022eb7df1875c | 4377b759-3e75-4b8e-a20a-9a9963617962 | [VirusTotal](https://www.virustotal.com/gui/file/a52dab060f34027e44c9198f6780af10cfa4f99183dc1595a23022eb7df1875c) (7) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/a52dab060f34027e44c9198f6780af10cfa4f99183dc1595a23022eb7df1875c) | 2142 |
 | 2026/12/15 |  AI人脸认证客户端B.exe   |  **银狐 (SilverFox)**   | 76022dac2a9e3067af2d461db15e397bb8a197e36103242258a8a378ebead9bd | acbf6c45-90cc-478d-ab41-ed739d369614 | [VirusTotal](https://www.virustotal.com/gui/file/76022dac2a9e3067af2d461db15e397bb8a197e36103242258a8a378ebead9bd) (13) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/76022dac2a9e3067af2d461db15e397bb8a197e36103242258a8a378ebead9bd) | 2143 |
 | 2026/12/15 |     员工护照PDF.exe      |  **银狐 (SilverFox)**   | 96b16c765bdc35c35c25462ededeca33772282b53a03c541ec2ef4abc9df911d | 8c015e7b-1137-471f-a59e-1d6c0677d2ea | [VirusTotal](https://www.virustotal.com/gui/file/96b16c765bdc35c35c25462ededeca33772282b53a03c541ec2ef4abc9df911d) (12) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/96b16c765bdc35c35c25462ededeca33772282b53a03c541ec2ef4abc9df911d) | 2144 |
+| 2026/12/17 |      setup (3).exe       |  **银狐 (SilverFox)**   | 532ac279adf39370c9babbd257109f087d337cbbe3eb28ed774e30bdce959f2b | 1522dfe9-59fd-439e-bf3a-5cc8da8924c6 | [VirusTotal](https://www.virustotal.com/gui/file/532ac279adf39370c9babbd257109f087d337cbbe3eb28ed774e30bdce959f2b) (5) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/532ac279adf39370c9babbd257109f087d337cbbe3eb28ed774e30bdce959f2b/) | 2145 |
+| 2026/12/17 |   SogouExplorer···.exe   |  **银狐 (SilverFox)**   | 62bf676132dcb39db23258af35840f2bbe04d74d6f5b35d9b41f55f1b141b1e2 | 408202f3-ee14-4928-9576-9d101bb22a05 | [VirusTotal](https://www.virustotal.com/gui/file/62bf676132dcb39db23258af35840f2bbe04d74d6f5b35d9b41f55f1b141b1e2) (12) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/62bf676132dcb39db23258af35840f2bbe04d74d6f5b35d9b41f55f1b141b1e2) | 2146 |
+| 2026/12/17 |         安装.exe         |  **银狐 (SilverFox)**   | 6bb177af44e1dfc198c6e8b0206cdbe3131532928cadef5a2b9a4f97610e53d8 | 9e4ccfb4-9736-4afa-812d-c3c45a6bfa5e | [VirusTotal](https://www.virustotal.com/gui/file/6bb177af44e1dfc198c6e8b0206cdbe3131532928cadef5a2b9a4f97610e53d8) (34) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/6bb177af44e1dfc198c6e8b0206cdbe3131532928cadef5a2b9a4f97610e53d8) | 2147 |
+| 2026/12/17 |         采购.exe         |  **银狐 (SilverFox)**   | da0d0588fc4cf1b8449c32cce14f3e2e3f5fe1a2b7eb4032c1d22936dcce8a7a | d530d103-d9bf-4225-b1e1-ab5672afef4e | [VirusTotal](https://www.virustotal.com/gui/file/da0d0588fc4cf1b8449c32cce14f3e2e3f5fe1a2b7eb4032c1d22936dcce8a7a) (17) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/da0d0588fc4cf1b8449c32cce14f3e2e3f5fe1a2b7eb4032c1d22936dcce8a7a) | 2148 |
+| 2026/12/17 | 点击此处安装简体中文.exe |  **银狐 (SilverFox)**   | b285debcbf2be4e5a32c68d3e361d31a14f37233c87d9e4fc2c3bdc539c790e8 | 4271b86c-caa7-45bf-9dd2-aa8076276114 | [VirusTotal](https://www.virustotal.com/gui/file/b285debcbf2be4e5a32c68d3e361d31a14f37233c87d9e4fc2c3bdc539c790e8) (5) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/b285debcbf2be4e5a32c68d3e361d31a14f37233c87d9e4fc2c3bdc539c790e8) | 2149 |
 |   ——————   |       ————————————       |      ————————————       |             ———————————————————————————————————              |         ————————————————————         |                           ————————                           |                         ————————————                         | ———  |
 
 > [!NOTE]
@@ -116,12 +116,6 @@
 
 |    日期    |                 URL                  |              类别              |                           有效载荷                           |                         URLhaus                          | 编号 |
 | :--------: | :----------------------------------: | :----------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :--: |
-| 2026/12/10 |         hxxps://quickq[.]vin         | **借助 VPN (QuickQ) 传播病毒** |                           同 1259                            |                            无                            | 1260 |
-| 2026/12/10 |        hxxps://quickq[.]forum        | **借助 VPN (QuickQ) 传播病毒** |                           同 1259                            |                            无                            | 1261 |
-| 2026/12/10 |     hxxps://quickicq[.]com[.]cn      | **借助 VPN (QuickQ) 传播病毒** |                           同 1259                            |                            无                            | 1262 |
-| 2026/12/10 |         hxxps://quickq[.]st          | **借助 VPN (QuickQ) 传播病毒** | hxxps://cloud-quick[.]link/download/1a8119efe13020f3/QuickQ[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184121) | 1263 |
-| 2026/12/10 |     hxxps://quickq-mi[.]com[.]cn     | **借助 VPN (QuickQ) 传播病毒** |     hxxps://quiclkq[.]com/win64-Quickq[.]1[.]2[.]6[.]zip     | [URLhaus Database](https://urlhaus.abuse.ch/url/4184128) | 1264 |
-| 2026/12/10 |         hxxps://qwickq[.]com         | **借助 VPN (QuickQ) 传播病毒** |                           同 1264                            |                            无                            | 1265 |
 | 2026/12/10 |      hxxps://qiuckp[.]com[.]cn       | **借助 VPN (QuickQ) 传播病毒** |                           同 1264                            |                            无                            | 1266 |
 | 2026/12/10 |       hxxps://quickqcar[.]com        | **借助 VPN (QuickQ) 传播病毒** | hxxps://2qqqqq[.]oss-cn-hongkong[.]aliyuncs[.]com/win32-quickq[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184124) | 1267 |
 | 2026/12/10 |  hxxps://www[.]quickqoao[.]com[.]cn  | **借助 VPN (QuickQ) 传播病毒** | hxxps://1117kkllj[.]oss-cn-hongkong[.]aliyuncs[.]com/win32-qulckq1[.]2[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184125) | 1268 |
@@ -136,6 +130,12 @@
 | 2026/12/15 |    hxxps://do[.]lvchar[.]com[.]cn    |  **借助 VPN (绿茶) 传播病毒**  |  同 1275，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1277 |
 | 2026/12/15 |      hxxps://lvchal[.]com[.]cn       |  **借助 VPN (绿茶) 传播病毒**  |  同 1275，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1278 |
 | 2026/12/15 |   hxxps://neo[.]lvchap[.]com[.]cn    |  **借助 VPN (绿茶) 传播病毒**  |  同 1275，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1279 |
+| 2026/12/17 |    hxxps://deepseekmo[.]com[.]cn     |  **仿冒 DeepSeek、传播病毒**   |                       有，载荷提取失败                       |                            无                            | 1280 |
+| 2026/12/17 |    hxxps://deepseekmy[.]com[.]cn     |  **仿冒 DeepSeek、传播病毒**   |                  有，同 1280，载荷提取失败                   |                            无                            | 1281 |
+| 2026/12/17 |    hxxps://deepseekxk[.]com[.]cn     |  **仿冒 DeepSeek、传播病毒**   |                  有，同 1280，载荷提取失败                   |                            无                            | 1282 |
+| 2026/12/17 |    hxxps://deepseekmz[.]com[.]cn     |  **仿冒 DeepSeek、传播病毒**   |                  有，同 1280，载荷提取失败                   |                            无                            | 1283 |
+| 2026/12/17 |    hxxps://deepseekrr[.]com[.]cn     |  **仿冒 DeepSeek、传播病毒**   |                  有，同 1280，载荷提取失败                   |                            无                            | 1284 |
+| 2026/12/17 |    hxxps://deepseekts[.]com[.]cn     |  **仿冒 DeepSeek、传播病毒**   |                  有，同 1280，载荷提取失败                   |                            无                            | 1285 |
 |   ——————   |         ————————————————————         |        ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 > [!NOTE]
@@ -162,7 +162,7 @@
 
 &emsp;&emsp;[《**“银狐” 威胁动态：官方及网络安全企业文章汇编**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/SilverFox_Articles.md) (已收录 57 篇文章)
 
-&emsp;&emsp;**银狐 IOC 情报合集**：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 2,818 项情报，实时更新)
+&emsp;&emsp;**银狐 IOC 情报合集**：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 2,833 项情报，实时更新)
 
 ## 人工智能 (AI)
 
