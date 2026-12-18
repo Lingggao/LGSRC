@@ -1274,6 +1274,8 @@
 | 2026/12/10 |               hxxps://quickq[.]st               | **借助 VPN (QuickQ) 传播病毒**  | hxxps://cloud-quick[.]link/download/1a8119efe13020f3/QuickQ[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184121) | 1263 |
 | 2026/12/10 |          hxxps://quickq-mi[.]com[.]cn           | **借助 VPN (QuickQ) 传播病毒**  |     hxxps://quiclkq[.]com/win64-Quickq[.]1[.]2[.]6[.]zip     | [URLhaus Database](https://urlhaus.abuse.ch/url/4184128) | 1264 |
 | 2026/12/10 |              hxxps://qwickq[.]com               | **借助 VPN (QuickQ) 传播病毒**  |                           同 1264                            |                            无                            | 1265 |
+| 2026/12/10 |            hxxps://qiuckp[.]com[.]cn            | **借助 VPN (QuickQ) 传播病毒**  |                           同 1264                            |                            无                            | 1266 |
+| 2026/12/10 |             hxxps://quickqcar[.]com             | **借助 VPN (QuickQ) 传播病毒**  | hxxps://2qqqqq[.]oss-cn-hongkong[.]aliyuncs[.]com/win32-quickq[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184124) | 1267 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
