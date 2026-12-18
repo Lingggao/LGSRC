@@ -1276,6 +1276,12 @@
 | 2026/12/10 |              hxxps://qwickq[.]com               | **借助 VPN (QuickQ) 传播病毒**  |                           同 1264                            |                            无                            | 1265 |
 | 2026/12/10 |            hxxps://qiuckp[.]com[.]cn            | **借助 VPN (QuickQ) 传播病毒**  |                           同 1264                            |                            无                            | 1266 |
 | 2026/12/10 |             hxxps://quickqcar[.]com             | **借助 VPN (QuickQ) 传播病毒**  | hxxps://2qqqqq[.]oss-cn-hongkong[.]aliyuncs[.]com/win32-quickq[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184124) | 1267 |
+| 2026/12/10 |       hxxps://www[.]quickqoao[.]com[.]cn        | **借助 VPN (QuickQ) 传播病毒**  | hxxps://1117kkllj[.]oss-cn-hongkong[.]aliyuncs[.]com/win32-qulckq1[.]2[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4184125) | 1268 |
+| 2026/12/11 |            hxxps://k(不予展示)0[.]cc            |    **色情类违法和不良信息**     |       (网络违法犯罪信息举报网站) J2026121122113900593        |                            无                            | 1269 |
+| 2026/12/11 |        hxxps://ta(不予展示)ec[.]top/···         |    **色情类违法和不良信息**     |       (网络违法犯罪信息举报网站) J2026121122113900593        |                            无                            | 1270 |
+| 2026/12/11 |      hxxps://12(不予展示)56[.]w···6[.]top       |    **色情类违法和不良信息**     |       (网络违法犯罪信息举报网站) J2026121122113900593        |                            无                            | 1271 |
+| 2026/12/12 |         hxxps://dash[.]mpf-ssd[.]space          |  **多应用供应链投毒事件、APT**  |     hxxps://dash[.]mpf-ssd[.]space/adocjdahfuiheoidnfjs      | [URLhaus Database](https://urlhaus.abuse.ch/url/4185643) | 1272 |
+| 2026/12/14 |             hxxps://protonpa[.]com              | **借助 VPN (Proton) 传播病毒**  |   hxxps://www[.]6qz2a[.]com/ProtonVpn_x64_1[.]0[.]5[.]zip    | [URLhaus Database](https://urlhaus.abuse.ch/url/4199287) | 1273 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
