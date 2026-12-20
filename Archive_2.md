@@ -1286,6 +1286,18 @@
 | 2026/12/15 |        hxxps://2209web[.]cdn-lvcha[.]cn         |  **借助 VPN (绿茶) 传播病毒**   | hxxps://pub-3fbcbbc0aa5d44babd6202d5e6355d54[.]r2[.]dev/cllgqxzxhay[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4204677) | 1275 |
 | 2026/12/15 |        hxxps://1593web[.]cdn-lvcha[.]cn         |  **借助 VPN (绿茶) 传播病毒**   |  同 1275，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1276 |
 | 2026/12/15 |         hxxps://do[.]lvchar[.]com[.]cn          |  **借助 VPN (绿茶) 传播病毒**   |  同 1275，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1277 |
+| 2026/12/15 |            hxxps://lvchal[.]com[.]cn            |  **借助 VPN (绿茶) 传播病毒**   |  同 1275，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1278 |
+| 2026/12/15 |         hxxps://neo[.]lvchap[.]com[.]cn         |  **借助 VPN (绿茶) 传播病毒**   |  同 1275，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1279 |
+| 2026/12/17 |          hxxps://deepseekmo[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                       有，载荷提取失败                       |                            无                            | 1280 |
+| 2026/12/17 |          hxxps://deepseekmy[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                  有，同 1280，载荷提取失败                   |                            无                            | 1281 |
+| 2026/12/17 |          hxxps://deepseekxk[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                  有，同 1280，载荷提取失败                   |                            无                            | 1282 |
+| 2026/12/17 |          hxxps://deepseekmz[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                  有，同 1280，载荷提取失败                   |                            无                            | 1283 |
+| 2026/12/17 |          hxxps://deepseekrr[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                  有，同 1280，载荷提取失败                   |                            无                            | 1284 |
+| 2026/12/17 |          hxxps://deepseekts[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                  有，同 1280，载荷提取失败                   |                            无                            | 1285 |
+| 2026/12/19 |  (回头看) hxxps://cn[.]deepseek-et[.]com[.]cn   |   **仿冒 DeepSeek、传播病毒**   |       (随机跳转) hxxps://1113web[.]zh-deepseek[.]cn 等       |                            无                            | 1286 |
+| 2026/12/19 |       hxxps://1113web[.]zh-deepseek[.]cn        |   **仿冒 DeepSeek、传播病毒**   | hxxps://0utpusetup[.]tos-cn-shanghai[.]volces[.]com/Outpusetup[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4229160) | 1287 |
+| 2026/12/19 |      hxxps://www[.]sdnau254[.]com/install       |        **传播银狐病毒**         |                       有，载荷提取失败                       | [URLhaus Database](https://urlhaus.abuse.ch/url/4234268) | 1288 |
+| 2026/12/19 |           hxxps://browser-sougou[.]im           |  **仿冒搜狗浏览器、传播病毒**   | hxxps://oss-asdhiuhnsdwudsad[.]com/download/SogouExplorer_Setup_x64_2100120000[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4234497) | 1289 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
