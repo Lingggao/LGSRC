@@ -58,9 +58,9 @@
 
 ## 数据
 
-&emsp;&emsp;上次更新时间：2026 年 12 月 20 日 1:00 (GMT+8)
+&emsp;&emsp;上次更新时间：2026 年 12 月 20 日 15:00 (GMT+8)
 
-&emsp;&emsp;**截至 2026 年 12 月 20 日，本中心已打击计算机病毒 / 恶意软件 2,160 个、恶意网站 1,296 个，累计为潜在受害者规避经济损失约 9,180,000 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
+&emsp;&emsp;**截至 2026 年 12 月 20 日，本中心已打击计算机病毒 / 恶意软件 2,161 个、恶意网站 1,296 个，累计为潜在受害者规避经济损失约 9,184,250 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
 
 &emsp;&emsp;在对抗网络犯罪的崇高事业中，本中心仅承担了少量协调类工作。**恶意载荷从发现到清除，离不开国家有关部门、安全社区与研究员、杀毒软件厂商及威胁情报提供商的共同努力**。在此，谨向他们致以诚挚谢意。
 
@@ -80,7 +80,6 @@
 
 |    日期    |          文件名          |           检测           |                            SHA256                            |             Internal ID              |                          VirusTotal                          |                        MalwareBazaar                         | 编号 |
 | :--------: | :----------------------: | :----------------------: | :----------------------------------------------------------: | :----------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :--: |
-| 2026/12/15 | 贝芝实业电子专用发票.exe |   **银狐 (SilverFox)**   | cbb0ed5bd9665d4ec641a49f487d61a00e6693e7fc44cadaebd70e3d8ea61abf | b7e46e8d-f8be-44d1-9df1-240e9dd80616 | [VirusTotal](https://www.virustotal.com/gui/file/cbb0ed5bd9665d4ec641a49f487d61a00e6693e7fc44cadaebd70e3d8ea61abf) (30) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/cbb0ed5bd9665d4ec641a49f487d61a00e6693e7fc44cadaebd70e3d8ea61abf) | 2141 |
 | 2026/12/15 |  DeepSeek Installe.exe   |   **银狐 (SilverFox)**   | a52dab060f34027e44c9198f6780af10cfa4f99183dc1595a23022eb7df1875c | 4377b759-3e75-4b8e-a20a-9a9963617962 | [VirusTotal](https://www.virustotal.com/gui/file/a52dab060f34027e44c9198f6780af10cfa4f99183dc1595a23022eb7df1875c) (7) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/a52dab060f34027e44c9198f6780af10cfa4f99183dc1595a23022eb7df1875c) | 2142 |
 | 2026/12/15 |  AI人脸认证客户端B.exe   |   **银狐 (SilverFox)**   | 76022dac2a9e3067af2d461db15e397bb8a197e36103242258a8a378ebead9bd | acbf6c45-90cc-478d-ab41-ed739d369614 | [VirusTotal](https://www.virustotal.com/gui/file/76022dac2a9e3067af2d461db15e397bb8a197e36103242258a8a378ebead9bd) (13) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/76022dac2a9e3067af2d461db15e397bb8a197e36103242258a8a378ebead9bd) | 2143 |
 | 2026/12/15 |     员工护照PDF.exe      |   **银狐 (SilverFox)**   | 96b16c765bdc35c35c25462ededeca33772282b53a03c541ec2ef4abc9df911d | 8c015e7b-1137-471f-a59e-1d6c0677d2ea | [VirusTotal](https://www.virustotal.com/gui/file/96b16c765bdc35c35c25462ededeca33772282b53a03c541ec2ef4abc9df911d) (12) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/96b16c765bdc35c35c25462ededeca33772282b53a03c541ec2ef4abc9df911d) | 2144 |
@@ -100,6 +99,7 @@
 | 2026/12/19 |        setup.exe         |   **银狐 (SilverFox)**   | eb11bb99a8767e791c20c66b6aea1cb532d3cafc4adecdb28ee3ba0676547968 | 99310599-7310-432b-9054-f826b2caecb8 | [VirusTotal](https://www.virustotal.com/gui/file/eb11bb99a8767e791c20c66b6aea1cb532d3cafc4adecdb28ee3ba0676547968) (15) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/eb11bb99a8767e791c20c66b6aea1cb532d3cafc4adecdb28ee3ba0676547968) | 2158 |
 | 2026/12/19 |  TGsetup-zz64.8.53.exe   |   **银狐 (SilverFox)**   | edb99e7b02dc7d6fbe129060a9795b52ff535e9876eed0cb94b0f6967231c086 | c5cb27d7-2be3-4c63-b7c7-0320e5f3e5c6 | [VirusTotal](https://www.virustotal.com/gui/file/edb99e7b02dc7d6fbe129060a9795b52ff535e9876eed0cb94b0f6967231c086) (8) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/edb99e7b02dc7d6fbe129060a9795b52ff535e9876eed0cb94b0f6967231c086) | 2159 |
 | 2026/12/19 |       wuhelper.exe       |   **银狐 (SilverFox)**   | 416ca26f0aa45398383a4c2c773708bb8c9e1dd015dff38d511847a60232ba0d | 6a4e01c6-b317-4670-957c-5647c1d1a4ba | [VirusTotal](https://www.virustotal.com/gui/file/416ca26f0aa45398383a4c2c773708bb8c9e1dd015dff38d511847a60232ba0d) (13) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/416ca26f0aa45398383a4c2c773708bb8c9e1dd015dff38d511847a60232ba0d) | 2160 |
+| 2026/12/20 |       runtime.exe        |       **Stealer**        | c5f7f30c1324ef201b8cde8e0841d66902657481164497498c74866e9a9cda10 | 8523c2f3-a8fa-4832-9263-945bcfb3e7cd | [VirusTotal](https://www.virustotal.com/gui/file/c5f7f30c1324ef201b8cde8e0841d66902657481164497498c74866e9a9cda10) (5) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/c5f7f30c1324ef201b8cde8e0841d66902657481164497498c74866e9a9cda10) | 2161 |
 |   ——————   |       ————————————       |       ————————————       |             ———————————————————————————————————              |         ————————————————————         |                           ————————                           |                         ————————————                         | ———  |
 
 > [!NOTE]
