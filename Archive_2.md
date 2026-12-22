@@ -1298,6 +1298,10 @@
 | 2026/12/19 |       hxxps://1113web[.]zh-deepseek[.]cn        |   **仿冒 DeepSeek、传播病毒**   | hxxps://0utpusetup[.]tos-cn-shanghai[.]volces[.]com/Outpusetup[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4229160) | 1287 |
 | 2026/12/19 |      hxxps://www[.]sdnau254[.]com/install       |        **传播银狐病毒**         |                       有，载荷提取失败                       | [URLhaus Database](https://urlhaus.abuse.ch/url/4234268) | 1288 |
 | 2026/12/19 |           hxxps://browser-sougou[.]im           |  **仿冒搜狗浏览器、传播病毒**   | hxxps://oss-asdhiuhnsdwudsad[.]com/download/SogouExplorer_Setup_x64_2100120000[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4234497) | 1289 |
+| 2026/12/19 |          hxxps://sogou-bing[.]com[.]cn          |  **仿冒搜狗浏览器、传播病毒**   |                           同 1289                            |                            无                            | 1290 |
+| 2026/12/19 |          hxxps://sogoubrowserty[.]com           |  **仿冒搜狗浏览器、传播病毒**   |             hxxps://www[.]sdnau254[.]com/install             | [URLhaus Database](https://urlhaus.abuse.ch/url/4234268) | 1291 |
+| 2026/12/19 |      hxxps://win-sougoubrowser[.]com[.]cn       |  **仿冒搜狗浏览器、传播病毒**   | hxxps://pleasecloud[.]oss-ap-southeast-7[.]aliyuncs[.]com/SogouiExpllorer28_win64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4234496) | 1292 |
+| 2026/12/19 |          hxxps://abc-sougou[.]com[.]cn          |  **仿冒搜狗浏览器、传播病毒**   | hxxps://pub-eedcaed43b4c45dabdb2f4ec6919b215[.]r2[.]dev/XawicAgent[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4234494) | 1293 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
