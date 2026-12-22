@@ -1302,6 +1302,15 @@
 | 2026/12/19 |          hxxps://sogoubrowserty[.]com           |  **仿冒搜狗浏览器、传播病毒**   |             hxxps://www[.]sdnau254[.]com/install             | [URLhaus Database](https://urlhaus.abuse.ch/url/4234268) | 1291 |
 | 2026/12/19 |      hxxps://win-sougoubrowser[.]com[.]cn       |  **仿冒搜狗浏览器、传播病毒**   | hxxps://pleasecloud[.]oss-ap-southeast-7[.]aliyuncs[.]com/SogouiExpllorer28_win64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4234496) | 1292 |
 | 2026/12/19 |          hxxps://abc-sougou[.]com[.]cn          |  **仿冒搜狗浏览器、传播病毒**   | hxxps://pub-eedcaed43b4c45dabdb2f4ec6919b215[.]r2[.]dev/XawicAgent[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4234494) | 1293 |
+| 2026/12/20 |            hxxps://k(不予展示)0[.]cc            |    **色情类违法和不良信息**     |       (网络违法犯罪信息举报网站) J2026122000230200008        |                            无                            | 1294 |
+| 2026/12/20 | hxxps://ha(不予展示)hy[.]vl···zl[.]com[.]cn/··· |    **色情类违法和不良信息**     |       (网络违法犯罪信息举报网站) J2026122000230200008        |                            无                            | 1295 |
+| 2026/12/20 |     hxxps://jm(不予展示)a5[.]f4···gv[.]top      |    **色情类违法和不良信息**     |       (网络违法犯罪信息举报网站) J2026122000230200008        |                            无                            | 1296 |
+| 2026/12/20 |               hxxp://syslog[.]sbs               |    **分发 Stealer 窃密木马**    |            hxxp://135[.]126[.]63[.]96/storage/id             |                            无                            | 1297 |
+| 2026/12/21 |          hxxps://deepseekxi[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   | hxxps://xiazairj[.]oss-cn-qingdao[.]aliyuncs[.]com/deepleek_hamees_1[.]2[.]0_win[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4247805) | 1298 |
+| 2026/12/21 |            hxxps://deepseek[.]boats             |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1299 |
+| 2026/12/21 |         hxxps://adv-deepseek[.]com[.]cn         |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1300 |
+| 2026/12/21 |         hxxps://hmk-deepseek[.]com[.]cn         |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1301 |
+| 2026/12/21 |         hxxps://rtb-deepseek[.]com[.]cn         |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1302 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
