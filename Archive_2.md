@@ -1312,6 +1312,11 @@
 | 2026/12/21 |         hxxps://hmk-deepseek[.]com[.]cn         |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1301 |
 | 2026/12/21 |         hxxps://rtb-deepseek[.]com[.]cn         |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1302 |
 | 2026/12/21 |          hxxps://deepseeklc[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1303 |
+| 2026/12/21 |          hxxps://deepseekdv[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1304 |
+| 2026/12/21 |          hxxps://deepseekdk[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1305 |
+| 2026/12/21 |          hxxps://deepseektf[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1306 |
+| 2026/12/21 |          hxxps://deepseekni[.]com[.]cn          |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1307 |
+| 2026/12/21 |         hxxps://deepseek-rty[.]com[.]cn         |   **仿冒 DeepSeek、传播病毒**   |                           同 1298                            |                            无                            | 1308 |
 |   ——————   |              ————————————————————               |         ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
