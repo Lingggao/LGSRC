@@ -1321,6 +1321,10 @@
 | 2026/12/22 |             hxxps://snippaste[.]net             | **仿冒 Snipaste 截图、传播病毒** |             hxxps://www[.]sdnau254[.]com/install             |                            无                            | 1310 |
 | 2026/12/22 |         hxxps://snipsateapp[.]com[.]cn          | **仿冒 Snipaste 截图、传播病毒** |      hxxps://app[.]snipastekn[.]cn/sni_pasteknwin[.]zip      | [URLhaus Database](https://urlhaus.abuse.ch/url/4257362) | 1311 |
 | 2026/12/22 |         hxxps://snipasteapps[.]com[.]cn         | **仿冒 Snipaste 截图、传播病毒** | hxxps://jietu212[.]oss-cn-hongkong[.]aliyuncs[.]com/Snipaste-2[.]11x64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4257283) | 1312 |
+| 2026/12/22 |              hxxp://sfcscan[.]sbs               |    **分发 Stealer 窃密木马**     |            hxxp://135[.]126[.]63[.]96/storage/id             |                            无                            | 1313 |
+| 2026/12/23 |           hxxps://qishuime[.]com[.]cn           |    **仿冒汽水音乐、传播病毒**    |      hxxps://qishuiapp[.]com/SodaMusic-v1[.]2[.]4[.]zip      | [URLhaus Database](https://urlhaus.abuse.ch/url/4266200) | 1314 |
+| 2026/12/23 |            hxxps://qishul[.]com[.]cn            |    **仿冒汽水音乐、传播病毒**    |                           同 1314                            |                            无                            | 1315 |
+| 2026/12/23 |           hxxps://qishuisg[.]com[.]cn           |    **仿冒汽水音乐、传播病毒**    |       (随机跳转) hxxps://1809web[.]cdn-qishui[.]com 等       |                            无                            | 1316 |
 |   ——————   |              ————————————————————               |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
