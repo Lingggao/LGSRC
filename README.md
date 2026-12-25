@@ -58,9 +58,9 @@
 
 ## 数据
 
-&emsp;&emsp;上次更新时间：2026 年 12 月 24 日 22:00 (GMT+8)
+&emsp;&emsp;上次更新时间：2026 年 12 月 26 日 1:00 (GMT+8)
 
-&emsp;&emsp;**截至 2026 年 12 月 24 日，本中心已打击计算机病毒 / 恶意软件 2,176 个、恶意网站 1,328 个，累计为潜在受害者规避经济损失约 9,248,000 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
+&emsp;&emsp;**截至 2026 年 12 月 26 日，本中心已打击计算机病毒 / 恶意软件 2,179 个、恶意网站 1,332 个，累计为潜在受害者规避经济损失约 9,260,750 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
 
 &emsp;&emsp;在对抗网络犯罪的崇高事业中，本中心仅承担了少量协调类工作。**恶意载荷从发现到清除，离不开国家有关部门、安全社区与研究员、杀毒软件厂商及威胁情报提供商的共同努力**。在此，谨向他们致以诚挚谢意。
 
@@ -80,9 +80,6 @@
 
 |    日期    |         文件名          |           检测           |                            SHA256                            |             Internal ID              |                          VirusTotal                          |                        MalwareBazaar                         | 编号 |
 | :--------: | :---------------------: | :----------------------: | :----------------------------------------------------------: | :----------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :--: |
-| 2026/12/19 | ···Growth Plan.pdf.exe  |   **银狐 (SilverFox)**   | 1e9097520198574079c43ef3ad7a87d4b3a03724b9dd39e0ecea01453e79636f | 481f78ee-a241-426b-bcc7-5e42c9871578 | [VirusTotal](https://www.virustotal.com/gui/file/1e9097520198574079c43ef3ad7a87d4b3a03724b9dd39e0ecea01453e79636f) (31) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/1e9097520198574079c43ef3ad7a87d4b3a03724b9dd39e0ecea01453e79636f) | 2157 |
-| 2026/12/19 |        setup.exe        |   **银狐 (SilverFox)**   | eb11bb99a8767e791c20c66b6aea1cb532d3cafc4adecdb28ee3ba0676547968 | 99310599-7310-432b-9054-f826b2caecb8 | [VirusTotal](https://www.virustotal.com/gui/file/eb11bb99a8767e791c20c66b6aea1cb532d3cafc4adecdb28ee3ba0676547968) (15) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/eb11bb99a8767e791c20c66b6aea1cb532d3cafc4adecdb28ee3ba0676547968) | 2158 |
-| 2026/12/19 |  TGsetup-zz64.8.53.exe  |   **银狐 (SilverFox)**   | edb99e7b02dc7d6fbe129060a9795b52ff535e9876eed0cb94b0f6967231c086 | c5cb27d7-2be3-4c63-b7c7-0320e5f3e5c6 | [VirusTotal](https://www.virustotal.com/gui/file/edb99e7b02dc7d6fbe129060a9795b52ff535e9876eed0cb94b0f6967231c086) (8) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/edb99e7b02dc7d6fbe129060a9795b52ff535e9876eed0cb94b0f6967231c086) | 2159 |
 | 2026/12/19 |      wuhelper.exe       |   **银狐 (SilverFox)**   | 416ca26f0aa45398383a4c2c773708bb8c9e1dd015dff38d511847a60232ba0d | 6a4e01c6-b317-4670-957c-5647c1d1a4ba | [VirusTotal](https://www.virustotal.com/gui/file/416ca26f0aa45398383a4c2c773708bb8c9e1dd015dff38d511847a60232ba0d) (13) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/416ca26f0aa45398383a4c2c773708bb8c9e1dd015dff38d511847a60232ba0d) | 2160 |
 | 2026/12/20 |       runtime.exe       |       **Stealer**        | c5f7f30c1324ef201b8cde8e0841d66902657481164497498c74866e9a9cda10 | 8523c2f3-a8fa-4832-9263-945bcfb3e7cd | [VirusTotal](https://www.virustotal.com/gui/file/c5f7f30c1324ef201b8cde8e0841d66902657481164497498c74866e9a9cda10) (5) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/c5f7f30c1324ef201b8cde8e0841d66902657481164497498c74866e9a9cda10) | 2161 |
 | 2026/12/21 | deepleek_hamees···.exe  |   **银狐 (SilverFox)**   | df2da6ffd10573c7dbce530197fef341118fc8360493d883d7e272a9a7b01e59 | dcc739f5-bb44-4953-b5eb-effbfc67e3a7 | [VirusTotal](https://www.virustotal.com/gui/file/df2da6ffd10573c7dbce530197fef341118fc8360493d883d7e272a9a7b01e59) (8) |                              无                              | 2162 |
@@ -117,33 +114,29 @@
 >
 > &emsp;为确保安全，网站地址将用 “hxxps://” 与 “[.]” 进行替换。**切勿尝试访问表格中列出的任何网址**。
 
-|    日期    |                 URL                  |               类别               |                           有效载荷                           |                         URLhaus                          | 编号 |
-| :--------: | :----------------------------------: | :------------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :--: |
-| 2026/12/21 |    hxxps://deepseek-sw[.]com[.]cn    |   **仿冒 DeepSeek、传播病毒**    |             有，载荷提取失败 (DeepSeek (4).exe)              |                            无                            | 1309 |
-| 2026/12/22 |       hxxps://snippaste[.]net        | **仿冒 Snipaste 截图、传播病毒** |             hxxps://www[.]sdnau254[.]com/install             |                            无                            | 1310 |
-| 2026/12/22 |    hxxps://snipsateapp[.]com[.]cn    | **仿冒 Snipaste 截图、传播病毒** |      hxxps://app[.]snipastekn[.]cn/sni_pasteknwin[.]zip      | [URLhaus Database](https://urlhaus.abuse.ch/url/4257362) | 1311 |
-| 2026/12/22 |   hxxps://snipasteapps[.]com[.]cn    | **仿冒 Snipaste 截图、传播病毒** | hxxps://jietu212[.]oss-cn-hongkong[.]aliyuncs[.]com/Snipaste-2[.]11x64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4257283) | 1312 |
-| 2026/12/22 |         hxxp://sfcscan[.]sbs         |    **分发 Stealer 窃密木马**     |            hxxp://135[.]126[.]63[.]96/storage/id             |                            无                            | 1313 |
-| 2026/12/23 |     hxxps://qishuime[.]com[.]cn      |    **仿冒汽水音乐、传播病毒**    |      hxxps://qishuiapp[.]com/SodaMusic-v1[.]2[.]4[.]zip      | [URLhaus Database](https://urlhaus.abuse.ch/url/4266200) | 1314 |
-| 2026/12/23 |      hxxps://qishul[.]com[.]cn       |    **仿冒汽水音乐、传播病毒**    |                           同 1314                            |                            无                            | 1315 |
-| 2026/12/23 |     hxxps://qishuisg[.]com[.]cn      |    **仿冒汽水音乐、传播病毒**    |       (随机跳转) hxxps://1809web[.]cdn-qishui[.]com 等       |                            无                            | 1316 |
-| 2026/12/23 |  hxxps://1809web[.]cdn-qishui[.]com  |    **仿冒汽水音乐、传播病毒**    |             有，载荷提取失败 (SodaMusic_x64.exe)             |                            无                            | 1317 |
-| 2026/12/23 |   hxxps://53web[.]cdn-qishui[.]com   |    **仿冒汽水音乐、传播病毒**    |  同 1317，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1318 |
-| 2026/12/23 | hxxps://media[.]qishui-tp[.]com[.]cn |    **仿冒汽水音乐、传播病毒**    |  同 1317，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1319 |
-| 2026/12/23 |  hxxps://app[.]qishui-lx[.]com[.]cn  |    **仿冒汽水音乐、传播病毒**    |  同 1317，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1320 |
-| 2026/12/23 |     hxxps://qishuivip[.]com[.]cn     |    **仿冒汽水音乐、传播病毒**    |                  hxxps://gouscc[.]com[.]cn                   |                            无                            | 1321 |
-| 2026/12/23 |      hxxps://gouscc[.]com[.]cn       |   **借助 VPN (狗急) 传播病毒**   | hxxps://2026gouji02[.]oss-cn-hongkong[.]aliyuncs[.]com/gojiSetup-6[.]19[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4266199) | 1322 |
-| 2026/12/23 |         31[.]56[.]189[.]194          |       **Stealer 窃密木马**       |      hxxps://31[.]56[.]189[.]194:443/api/v2/checkin 等       |                            无                            | 1323 |
-| 2026/12/24 |    hxxps://apphellogpt[.]com[.]cn    |   **仿冒 HelloGPT、传播病毒**    |             hxxps://dl[.]hg-hellogpt[.]com[.]cn              |                            无                            | 1324 |
-| 2026/12/24 |    hxxps://gpthellogpt[.]com[.]cn    |   **仿冒 HelloGPT、传播病毒**    |                           同 1324                            |                            无                            | 1325 |
-| 2026/12/24 | hxxps://dl[.]hg-hellogpt[.]com[.]cn  |   **仿冒 HelloGPT、传播病毒**    | hxxps://asd123456-1511914515[.]cos[.]ap-shanghai[.]myqcloud[.]com/winx64-Setup-HLelo-GPT_x188[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4291335) | 1326 |
-| 2026/12/24 |       hxxps://hello0gpt[.]com        |   **仿冒 HelloGPT、传播病毒**    | hxxps://hellowgptxz[.]oss-cn-hongkong[.]aliyuncs[.]com/HelloGPT_14559_x64[.]zip |                            无                            | 1327 |
-| 2026/12/24 |       hxxps://hellogptzh[.]com       |   **仿冒 HelloGPT、传播病毒**    | hxxps://hellogptzh[.]com/assets/download/Hello-GPTwin6[.]4[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4291653) | 1328 |
-| 2026/12/25 |       https://os.fershu.com.cn       |      **仿冒飞书、传播病毒**      |        (随机跳转) hxxps://265web[.]cdn-feishu[.]cn 等        |                            无                            | 1329 |
-| 2026/12/25 |     https://265web.cdn-feishu.cn     |      **仿冒飞书、传播病毒**      | https://assssqqqs222222233.tos-cn-beijing.volces.com/tianxiasetup.zip |                            无                            | 1330 |
-| 2026/12/25 |    https://2871web.cdn-feishu.cn     |      **仿冒飞书、传播病毒**      | https://feishu01.tos-cn-beijing.volces.com/feishu_downloader.zip |                            无                            | 1331 |
-| 2026/12/25 |      https://npm.feishug.com.cn      |      **仿冒飞书、传播病毒**      |  同 1329，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1332 |
-|   ——————   |         ————————————————————         |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
+|    日期    |                 URL                  |             类别             |                           有效载荷                           |                         URLhaus                          | 编号 |
+| :--------: | :----------------------------------: | :--------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :--: |
+| 2026/12/22 |         hxxp://sfcscan[.]sbs         |  **分发 Stealer 窃密木马**   |            hxxp://135[.]126[.]63[.]96/storage/id             |                            无                            | 1313 |
+| 2026/12/23 |     hxxps://qishuime[.]com[.]cn      |  **仿冒汽水音乐、传播病毒**  |      hxxps://qishuiapp[.]com/SodaMusic-v1[.]2[.]4[.]zip      | [URLhaus Database](https://urlhaus.abuse.ch/url/4266200) | 1314 |
+| 2026/12/23 |      hxxps://qishul[.]com[.]cn       |  **仿冒汽水音乐、传播病毒**  |                           同 1314                            |                            无                            | 1315 |
+| 2026/12/23 |     hxxps://qishuisg[.]com[.]cn      |  **仿冒汽水音乐、传播病毒**  |       (随机跳转) hxxps://1809web[.]cdn-qishui[.]com 等       |                            无                            | 1316 |
+| 2026/12/23 |  hxxps://1809web[.]cdn-qishui[.]com  |  **仿冒汽水音乐、传播病毒**  |             有，载荷提取失败 (SodaMusic_x64.exe)             |                            无                            | 1317 |
+| 2026/12/23 |   hxxps://53web[.]cdn-qishui[.]com   |  **仿冒汽水音乐、传播病毒**  |  同 1317，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1318 |
+| 2026/12/23 | hxxps://media[.]qishui-tp[.]com[.]cn |  **仿冒汽水音乐、传播病毒**  |  同 1317，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1319 |
+| 2026/12/23 |  hxxps://app[.]qishui-lx[.]com[.]cn  |  **仿冒汽水音乐、传播病毒**  |  同 1317，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1320 |
+| 2026/12/23 |     hxxps://qishuivip[.]com[.]cn     |  **仿冒汽水音乐、传播病毒**  |                  hxxps://gouscc[.]com[.]cn                   |                            无                            | 1321 |
+| 2026/12/23 |      hxxps://gouscc[.]com[.]cn       | **借助 VPN (狗急) 传播病毒** | hxxps://2026gouji02[.]oss-cn-hongkong[.]aliyuncs[.]com/gojiSetup-6[.]19[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4266199) | 1322 |
+| 2026/12/23 |         31[.]56[.]189[.]194          |     **Stealer 窃密木马**     |      hxxps://31[.]56[.]189[.]194:443/api/v2/checkin 等       |                            无                            | 1323 |
+| 2026/12/24 |    hxxps://apphellogpt[.]com[.]cn    | **仿冒 HelloGPT、传播病毒**  |             hxxps://dl[.]hg-hellogpt[.]com[.]cn              |                            无                            | 1324 |
+| 2026/12/24 |    hxxps://gpthellogpt[.]com[.]cn    | **仿冒 HelloGPT、传播病毒**  |                           同 1324                            |                            无                            | 1325 |
+| 2026/12/24 | hxxps://dl[.]hg-hellogpt[.]com[.]cn  | **仿冒 HelloGPT、传播病毒**  | hxxps://asd123456-1511914515[.]cos[.]ap-shanghai[.]myqcloud[.]com/winx64-Setup-HLelo-GPT_x188[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4291335) | 1326 |
+| 2026/12/24 |       hxxps://hello0gpt[.]com        | **仿冒 HelloGPT、传播病毒**  | hxxps://hellowgptxz[.]oss-cn-hongkong[.]aliyuncs[.]com/HelloGPT_14559_x64[.]zip |                            无                            | 1327 |
+| 2026/12/24 |       hxxps://hellogptzh[.]com       | **仿冒 HelloGPT、传播病毒**  | hxxps://hellogptzh[.]com/assets/download/Hello-GPTwin6[.]4[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4291653) | 1328 |
+| 2026/12/25 |    hxxps://os[.]fershu[.]com[.]cn    |    **仿冒飞书、传播病毒**    |        (随机跳转) hxxps://265web[.]cdn-feishu[.]cn 等        |                            无                            | 1329 |
+| 2026/12/25 |   hxxps://265web[.]cdn-feishu[.]cn   |    **仿冒飞书、传播病毒**    | hxxps://assssqqqs222222233[.]tos-cn-beijing[.]volces[.]com/tianxiasetup[.]zip |                            无                            | 1330 |
+| 2026/12/25 |  hxxps://2871web[.]cdn-feishu[.]cn   |    **仿冒飞书、传播病毒**    | hxxps://feishu01[.]tos-cn-beijing[.]volces[.]com/feishu_downloader[.]zip |                            无                            | 1331 |
+| 2026/12/25 |   hxxps://npm[.]feishug[.]com[.]cn   |    **仿冒飞书、传播病毒**    |  同 1329，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1332 |
+|   ——————   |         ————————————————————         |       ———————————————        |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 > [!NOTE]
 >
