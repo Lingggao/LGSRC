@@ -100,6 +100,9 @@
 | 2026/12/24 |  winx64···GPT_x188.exe  |   **银狐 (SilverFox)**   | 258d38f5122df44ad76b7fda96706320c42b523e1b1950c9755eb7a5600e0f74 | 2d194b56-9919-4da8-aace-4ec51ced6fb6 | [VirusTotal](https://www.virustotal.com/gui/file/258d38f5122df44ad76b7fda96706320c42b523e1b1950c9755eb7a5600e0f74) (6) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/258d38f5122df44ad76b7fda96706320c42b523e1b1950c9755eb7a5600e0f74) | 2174 |
 | 2026/12/24 | 最新版2345看图王···.exe |   **银狐 (SilverFox)**   | 21b4b84b094075346e32d3fe03b8255076f0c6b357756c8596f3d63c4b266bfe | e9ad2c7a-2ee0-4e23-8a67-068d6f36517b | [VirusTotal](https://www.virustotal.com/gui/file/21b4b84b094075346e32d3fe03b8255076f0c6b357756c8596f3d63c4b266bfe) (18) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/21b4b84b094075346e32d3fe03b8255076f0c6b357756c8596f3d63c4b266bfe) | 2175 |
 | 2026/12/24 |        xmrig.exe        |    **Xmrig 挖矿木马**    | 3b22ced66b1d45f227d601b6698de2cae3b8f106ae473e874efe56e26395c7ac | a48f62f2-fcba-40a1-9045-0a956ea1fed7 | [VirusTotal](https://www.virustotal.com/gui/file/3b22ced66b1d45f227d601b6698de2cae3b8f106ae473e874efe56e26395c7ac) (56) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/3b22ced66b1d45f227d601b6698de2cae3b8f106ae473e874efe56e26395c7ac) | 2176 |
+| 2026/12/25 |   156.251.11.211.img    | **银狐 (SilverFox.sx)**  | d9c8f80cda3806bc883dc5a0c94116193a03c37da9c2f78baffcaec9f181a1e3 | 18c63c7b-b0eb-4747-924a-64a6459c6614 | [VirusTotal](https://www.virustotal.com/gui/file/d9c8f80cda3806bc883dc5a0c94116193a03c37da9c2f78baffcaec9f181a1e3) (24) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/d9c8f80cda3806bc883dc5a0c94116193a03c37da9c2f78baffcaec9f181a1e3) | 2177 |
+| 2026/12/25 |  feishu_downloader.exe  |   **银狐 (SilverFox)**   | 9b2dc4bd6d6da297403da95c74906d9fdebddce2df916406407a6ee88df502af | e3ebdb0a-c118-4bd7-9eef-e0e60d768b3f | [VirusTotal](https://www.virustotal.com/gui/file/9b2dc4bd6d6da297403da95c74906d9fdebddce2df916406407a6ee88df502af) (14) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/9b2dc4bd6d6da297403da95c74906d9fdebddce2df916406407a6ee88df502af) | 2178 |
+| 2026/12/25 |      Rainmeter.dll      | **银狐 (SilverFox.sx)**  | c8e6d1bdb95b6cacd21bb5b5ffb6ac08d2170fbba7eafa5de9258d75e6cc4a8e | 9d8d2020-1fb9-489a-b79c-eaa620794744 | [VirusTotal](https://www.virustotal.com/gui/file/c8e6d1bdb95b6cacd21bb5b5ffb6ac08d2170fbba7eafa5de9258d75e6cc4a8e) (15) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/c8e6d1bdb95b6cacd21bb5b5ffb6ac08d2170fbba7eafa5de9258d75e6cc4a8e) | 2179 |
 |   ——————   |      ————————————       |       ————————————       |             ———————————————————————————————————              |         ————————————————————         |                           ————————                           |                         ————————————                         | ———  |
 
 > [!NOTE]
@@ -136,6 +139,10 @@
 | 2026/12/24 | hxxps://dl[.]hg-hellogpt[.]com[.]cn  |   **仿冒 HelloGPT、传播病毒**    | hxxps://asd123456-1511914515[.]cos[.]ap-shanghai[.]myqcloud[.]com/winx64-Setup-HLelo-GPT_x188[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4291335) | 1326 |
 | 2026/12/24 |       hxxps://hello0gpt[.]com        |   **仿冒 HelloGPT、传播病毒**    | hxxps://hellowgptxz[.]oss-cn-hongkong[.]aliyuncs[.]com/HelloGPT_14559_x64[.]zip |                            无                            | 1327 |
 | 2026/12/24 |       hxxps://hellogptzh[.]com       |   **仿冒 HelloGPT、传播病毒**    | hxxps://hellogptzh[.]com/assets/download/Hello-GPTwin6[.]4[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4291653) | 1328 |
+| 2026/12/25 |       https://os.fershu.com.cn       |      **仿冒飞书、传播病毒**      |        (随机跳转) hxxps://265web[.]cdn-feishu[.]cn 等        |                            无                            | 1329 |
+| 2026/12/25 |     https://265web.cdn-feishu.cn     |      **仿冒飞书、传播病毒**      | https://assssqqqs222222233.tos-cn-beijing.volces.com/tianxiasetup.zip |                            无                            | 1330 |
+| 2026/12/25 |    https://2871web.cdn-feishu.cn     |      **仿冒飞书、传播病毒**      | https://feishu01.tos-cn-beijing.volces.com/feishu_downloader.zip |                            无                            | 1331 |
+| 2026/12/25 |      https://npm.feishug.com.cn      |      **仿冒飞书、传播病毒**      |  同 1329，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1332 |
 |   ——————   |         ————————————————————         |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 > [!NOTE]
@@ -162,7 +169,7 @@
 
 &emsp;&emsp;[《**“银狐” 威胁动态：官方及网络安全企业文章汇编**》](https://github.com/Lingggao/LGSRC/blob/main/Documents/SilverFox_Articles.md) (已收录 57 篇文章)
 
-&emsp;&emsp;**银狐 IOC 情报合集**：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 2,926 项情报，实时更新)
+&emsp;&emsp;**银狐 IOC 情报合集**：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 2,937 项情报，实时更新)
 
 ## 人工智能 (AI)
 
