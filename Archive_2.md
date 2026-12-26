@@ -1325,6 +1325,18 @@
 | 2026/12/23 |           hxxps://qishuime[.]com[.]cn           |    **仿冒汽水音乐、传播病毒**    |      hxxps://qishuiapp[.]com/SodaMusic-v1[.]2[.]4[.]zip      | [URLhaus Database](https://urlhaus.abuse.ch/url/4266200) | 1314 |
 | 2026/12/23 |            hxxps://qishul[.]com[.]cn            |    **仿冒汽水音乐、传播病毒**    |                           同 1314                            |                            无                            | 1315 |
 | 2026/12/23 |           hxxps://qishuisg[.]com[.]cn           |    **仿冒汽水音乐、传播病毒**    |       (随机跳转) hxxps://1809web[.]cdn-qishui[.]com 等       |                            无                            | 1316 |
+| 2026/12/23 |       hxxps://1809web[.]cdn-qishui[.]com        |    **仿冒汽水音乐、传播病毒**    |             有，载荷提取失败 (SodaMusic_x64.exe)             |                            无                            | 1317 |
+| 2026/12/23 |        hxxps://53web[.]cdn-qishui[.]com         |    **仿冒汽水音乐、传播病毒**    |  同 1317，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1318 |
+| 2026/12/23 |      hxxps://media[.]qishui-tp[.]com[.]cn       |    **仿冒汽水音乐、传播病毒**    |  同 1317，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1319 |
+| 2026/12/23 |       hxxps://app[.]qishui-lx[.]com[.]cn        |    **仿冒汽水音乐、传播病毒**    |  同 1317，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1320 |
+| 2026/12/23 |          hxxps://qishuivip[.]com[.]cn           |    **仿冒汽水音乐、传播病毒**    |                  hxxps://gouscc[.]com[.]cn                   |                            无                            | 1321 |
+| 2026/12/23 |            hxxps://gouscc[.]com[.]cn            |   **借助 VPN (狗急) 传播病毒**   | hxxps://2026gouji02[.]oss-cn-hongkong[.]aliyuncs[.]com/gojiSetup-6[.]19[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4266199) | 1322 |
+| 2026/12/23 |               31[.]56[.]189[.]194               |       **Stealer 窃密木马**       |      hxxps://31[.]56[.]189[.]194:443/api/v2/checkin 等       |                            无                            | 1323 |
+| 2026/12/24 |         hxxps://apphellogpt[.]com[.]cn          |   **仿冒 HelloGPT、传播病毒**    |             hxxps://dl[.]hg-hellogpt[.]com[.]cn              |                            无                            | 1324 |
+| 2026/12/24 |         hxxps://gpthellogpt[.]com[.]cn          |   **仿冒 HelloGPT、传播病毒**    |                           同 1324                            |                            无                            | 1325 |
+| 2026/12/24 |       hxxps://dl[.]hg-hellogpt[.]com[.]cn       |   **仿冒 HelloGPT、传播病毒**    | hxxps://asd123456-1511914515[.]cos[.]ap-shanghai[.]myqcloud[.]com/winx64-Setup-HLelo-GPT_x188[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4291335) | 1326 |
+| 2026/12/24 |             hxxps://hello0gpt[.]com             |   **仿冒 HelloGPT、传播病毒**    | hxxps://hellowgptxz[.]oss-cn-hongkong[.]aliyuncs[.]com/HelloGPT_14559_x64[.]zip |                            无                            | 1327 |
+| 2026/12/24 |            hxxps://hellogptzh[.]com             |   **仿冒 HelloGPT、传播病毒**    | hxxps://hellogptzh[.]com/assets/download/Hello-GPTwin6[.]4[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4291653) | 1328 |
 |   ——————   |              ————————————————————               |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
