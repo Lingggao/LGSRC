@@ -1337,6 +1337,7 @@
 | 2026/12/24 |       hxxps://dl[.]hg-hellogpt[.]com[.]cn       |   **仿冒 HelloGPT、传播病毒**    | hxxps://asd123456-1511914515[.]cos[.]ap-shanghai[.]myqcloud[.]com/winx64-Setup-HLelo-GPT_x188[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4291335) | 1326 |
 | 2026/12/24 |             hxxps://hello0gpt[.]com             |   **仿冒 HelloGPT、传播病毒**    | hxxps://hellowgptxz[.]oss-cn-hongkong[.]aliyuncs[.]com/HelloGPT_14559_x64[.]zip |                            无                            | 1327 |
 | 2026/12/24 |            hxxps://hellogptzh[.]com             |   **仿冒 HelloGPT、传播病毒**    | hxxps://hellogptzh[.]com/assets/download/Hello-GPTwin6[.]4[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4291653) | 1328 |
+| 2026/12/25 |         hxxps://os[.]fershu[.]com[.]cn          |      **仿冒飞书、传播病毒**      |        (随机跳转) hxxps://265web[.]cdn-feishu[.]cn 等        |                            无                            | 1329 |
 |   ——————   |              ————————————————————               |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
