@@ -1338,6 +1338,12 @@
 | 2026/12/24 |             hxxps://hello0gpt[.]com             |   **仿冒 HelloGPT、传播病毒**    | hxxps://hellowgptxz[.]oss-cn-hongkong[.]aliyuncs[.]com/HelloGPT_14559_x64[.]zip |                            无                            | 1327 |
 | 2026/12/24 |            hxxps://hellogptzh[.]com             |   **仿冒 HelloGPT、传播病毒**    | hxxps://hellogptzh[.]com/assets/download/Hello-GPTwin6[.]4[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4291653) | 1328 |
 | 2026/12/25 |         hxxps://os[.]fershu[.]com[.]cn          |      **仿冒飞书、传播病毒**      |        (随机跳转) hxxps://265web[.]cdn-feishu[.]cn 等        |                            无                            | 1329 |
+| 2026/12/25 |        hxxps://265web[.]cdn-feishu[.]cn         |      **仿冒飞书、传播病毒**      | hxxps://assssqqqs222222233[.]tos-cn-beijing[.]volces[.]com/tianxiasetup[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4331344) | 1330 |
+| 2026/12/25 |        hxxps://2871web[.]cdn-feishu[.]cn        |      **仿冒飞书、传播病毒**      | hxxps://feishu01[.]tos-cn-beijing[.]volces[.]com/feishu_downloader[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4331417) | 1331 |
+| 2026/12/25 |        hxxps://npm[.]feishug[.]com[.]cn         |      **仿冒飞书、传播病毒**      |  同 1329，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1332 |
+| 2026/12/26 |             hxxps://uujiasuqi[.]xin             | **仿冒网易 UU 加速器、传播病毒** |             hxxps://yegkjasgjsg[.]club/UU[.]zip              | [URLhaus Database](https://urlhaus.abuse.ch/url/4342698) | 1333 |
+| 2026/12/26 |             hxxps://uujiasuqi[.]me              | **仿冒网易 UU 加速器、传播病毒** |                           同 1333                            |                            无                            | 1334 |
+| 2026/12/26 |             hxxps://uujiasuqi[.]im              | **仿冒网易 UU 加速器、传播病毒** |                           同 1333                            |                            无                            | 1335 |
 |   ——————   |              ————————————————————               |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
