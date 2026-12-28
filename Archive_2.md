@@ -1349,6 +1349,11 @@
 | 2026/12/27 |            hxxps://todeskapps[.]com             |    **仿冒 ToDesk、传播病毒**     |       hxxps://app[.]pcdsxws[.]xyz/p28/ToDesk_x64[.]zip       | [URLhaus Database](https://urlhaus.abuse.ch/url/4357968) | 1338 |
 | 2026/12/27 |           hxxps://todeskco[.]com[.]cn           |    **仿冒 ToDesk、传播病毒**     |    (随机跳转) hxxps://1576web[.]cdn-todesk[.]com[.]cn 等     |                            无                            | 1339 |
 | 2026/12/27 |     hxxps://1576web[.]cdn-todesk[.]com[.]cn     |    **仿冒 ToDesk、传播病毒**     | hxxps://toto1[.]oss-cn-hongkong[.]aliyuncs[.]com/tdosk_stup[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4357874) | 1340 |
+| 2026/12/27 |     hxxps://335web[.]cdn-todesk[.]com[.]cn      |    **仿冒 ToDesk、传播病毒**     |  同 1340，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1341 |
+| 2026/12/27 |             hxxps://todesk-rt[.]com             |    **仿冒 ToDesk、传播病毒**     |               hxxps://www[.]iioc[.]eu[.]cc/sys               |                            无                            | 1342 |
+| 2026/12/27 |             hxxps://todesk-cf[.]cn              |    **仿冒 ToDesk、传播病毒**     |                       有，载荷提取失败                       |                            无                            | 1343 |
+| 2026/12/27 |             hxxps://todesk-ws[.]cn              |    **仿冒 ToDesk、传播病毒**     |                       有，载荷提取失败                       |                            无                            | 1344 |
+| 2026/12/27 |       hxxps://live[.]tobeskvip[.]com[.]cn       |    **仿冒 ToDesk、传播病毒**     |        (随机跳转) hxxps://378web[.]todesk-mb[.]com 等        |                            无                            | 1345 |
 |   ——————   |              ————————————————————               |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
