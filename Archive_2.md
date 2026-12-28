@@ -1344,6 +1344,11 @@
 | 2026/12/26 |             hxxps://uujiasuqi[.]xin             | **仿冒网易 UU 加速器、传播病毒** |             hxxps://yegkjasgjsg[.]club/UU[.]zip              | [URLhaus Database](https://urlhaus.abuse.ch/url/4342698) | 1333 |
 | 2026/12/26 |             hxxps://uujiasuqi[.]me              | **仿冒网易 UU 加速器、传播病毒** |                           同 1333                            |                            无                            | 1334 |
 | 2026/12/26 |             hxxps://uujiasuqi[.]im              | **仿冒网易 UU 加速器、传播病毒** |                           同 1333                            |                            无                            | 1335 |
+| 2026/12/26 |            hxxps://uuu168[.]com[.]cn            | **仿冒网易 UU 加速器、传播病毒** |       hxxps://lgokkgg[.]top/downloads/uu/latest[.]zip        | [URLhaus Database](https://urlhaus.abuse.ch/url/4345467) | 1336 |
+| 2026/12/27 |        hxxps://www[.]iioc[.]eu[.]cc/sys         |         **传播银狐病毒**         |                       有，载荷提取失败                       | [URLhaus Database](https://urlhaus.abuse.ch/url/4357873) | 1337 |
+| 2026/12/27 |            hxxps://todeskapps[.]com             |    **仿冒 ToDesk、传播病毒**     |       hxxps://app[.]pcdsxws[.]xyz/p28/ToDesk_x64[.]zip       | [URLhaus Database](https://urlhaus.abuse.ch/url/4357968) | 1338 |
+| 2026/12/27 |           hxxps://todeskco[.]com[.]cn           |    **仿冒 ToDesk、传播病毒**     |    (随机跳转) hxxps://1576web[.]cdn-todesk[.]com[.]cn 等     |                            无                            | 1339 |
+| 2026/12/27 |     hxxps://1576web[.]cdn-todesk[.]com[.]cn     |    **仿冒 ToDesk、传播病毒**     | hxxps://toto1[.]oss-cn-hongkong[.]aliyuncs[.]com/tdosk_stup[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4357874) | 1340 |
 |   ——————   |              ————————————————————               |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
