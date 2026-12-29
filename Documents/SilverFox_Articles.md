@@ -9,6 +9,11 @@
 
 ### 文章
 
+[058]  
+《[**“银狐”木马钻进任务管理器冒充“Defender”？奇安信情报沙箱把它的底细全扒了**](https://mp.weixin.qq.com/s/06_0L3I6CApEtfgB-3KWaA)》  
+**奇安信威胁情报中心 (奇安信科技集团股份有限公司)**，2026 年 12 月  
+网址：[https://mp.weixin.qq.com/s/06_0L3I6CApEtfgB-3KWaA](https://mp.weixin.qq.com/s/06_0L3I6CApEtfgB-3KWaA)
+
 [057]  
 《[**代表性解决方案！启明星辰“银狐”防御方案，构筑产业化攻击一站式防线**](https://mp.weixin.qq.com/s/uUfBZ3kaxin1ms1aUzZ_Ng)》  
 **启明星辰集团 (启明星辰信息技术集团股份有限公司)**，2026 年 12 月  

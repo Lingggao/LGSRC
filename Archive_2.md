@@ -1354,6 +1354,14 @@
 | 2026/12/27 |             hxxps://todesk-cf[.]cn              |    **仿冒 ToDesk、传播病毒**     |                       有，载荷提取失败                       |                            无                            | 1343 |
 | 2026/12/27 |             hxxps://todesk-ws[.]cn              |    **仿冒 ToDesk、传播病毒**     |                       有，载荷提取失败                       |                            无                            | 1344 |
 | 2026/12/27 |       hxxps://live[.]tobeskvip[.]com[.]cn       |    **仿冒 ToDesk、传播病毒**     |        (随机跳转) hxxps://378web[.]todesk-mb[.]com 等        |                            无                            | 1345 |
+| 2026/12/27 |        hxxps://378web[.]todesk-mb[.]com         |    **仿冒 ToDesk、传播病毒**     |                       有，载荷提取失败                       |                            无                            | 1346 |
+| 2026/12/27 |        hxxps://2975web[.]todesk-mb[.]com        |    **仿冒 ToDesk、传播病毒**     |                       有，载荷提取失败                       |                            无                            | 1347 |
+| 2026/12/27 |      hxxps://sync[.]tobeskhome[.]com[.]cn       |    **仿冒 ToDesk、传播病毒**     |  同 1345，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1348 |
+| 2026/12/27 |              hxxp://syscache[.]cfd              |    **分发 Stealer 窃密木马**     |           hxxp://31[.]56[.]189[.]194/signup[.]exe            |                            无                            | 1349 |
+| 2026/12/28 |          hxxps://soft-oray[.]com[.]cn           |     **仿冒向日葵、传播病毒**     | hxxps://pleasephone[.]oss-ap-northeast-1[.]aliyuncs[.]com/AweSun_Setup_x64[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4364948) | 1350 |
+| 2026/12/28 |         hxxps://mobile-oray[.]com[.]cn          |     **仿冒向日葵、传播病毒**     |                           同 1350                            |                            无                            | 1351 |
+| 2026/12/28 |           hxxps://sj-oray[.]com[.]cn            |     **仿冒向日葵、传播病毒**     |                           同 1350                            |                            无                            | 1352 |
+| 2026/12/28 |           hxxps://mac-oray[.]com[.]cn           |     **仿冒向日葵、传播病毒**     |                           同 1350                            |                            无                            | 1353 |
 |   ——————   |              ————————————————————               |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
