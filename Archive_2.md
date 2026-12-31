@@ -1363,6 +1363,8 @@
 | 2026/12/28 |           hxxps://sj-oray[.]com[.]cn            |     **仿冒向日葵、传播病毒**     |                           同 1350                            |                            无                            | 1352 |
 | 2026/12/28 |           hxxps://mac-oray[.]com[.]cn           |     **仿冒向日葵、传播病毒**     |                           同 1350                            |                            无                            | 1353 |
 | 2026/12/28 |          hxxps://blog-oray[.]com[.]cn           |     **仿冒向日葵、传播病毒**     |                           同 1350                            |                            无                            | 1354 |
+| 2026/12/28 |         (回头看) hxxps://sunlogim[.]com         |     **仿冒向日葵、传播病毒**     |  hxxps://pcdanbbc[.]appdlhub[.]workers[.]dev/sunlogim[.]zip  | [URLhaus Database](https://urlhaus.abuse.ch/url/4364774) | 1355 |
+| 2026/12/28 |       (回头看) hxxps://app-yifanyi[.]com        |     **仿冒易翻译、传播病毒**     | hxxps://app-yifanyi[.]com/generated_pages/moban30/static/download/Setup[.]zip |                            无                            | 1356 |
 |   ——————   |              ————————————————————               |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
