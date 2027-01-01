@@ -58,9 +58,9 @@
 
 ## 数据
 
-&emsp;&emsp;上次更新时间：2026 年 12 月 31 日 21:00 (GMT+8)
+&emsp;&emsp;上次更新时间：2027 年 1 月 1 日 13:00 (GMT+8)
 
-&emsp;&emsp;**截至 2026 年 12 月 31 日，本中心已打击计算机病毒 / 恶意软件 2,204 个、恶意网站 1,376 个，累计为潜在受害者规避经济损失约 9,367,000 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
+&emsp;&emsp;**截至 2027 年 1 月 1 日，本中心已打击计算机病毒 / 恶意软件 2,207 个、恶意网站 1,384 个，累计为潜在受害者规避经济损失约 9,379,750 元人民币**。[ $$E = \sum (W_i \times P_{\text{exec}} \times N_{\text{victim}} \times P_{\text{monetize}} \times V_{\text{loss}})$$ ] ([何意味？](https://github.com/Lingggao/LGSRC/blob/main/Documents/LossModel.md))
 
 &emsp;&emsp;在对抗网络犯罪的崇高事业中，本中心仅承担了少量协调类工作。**恶意载荷从发现到清除，离不开国家有关部门、安全社区与研究员、杀毒软件厂商及威胁情报提供商的共同努力**。在此，谨向他们致以诚挚谢意。
 
@@ -80,9 +80,6 @@
 
 |    日期    |          文件名           |           检测            |                            SHA256                            |             Internal ID              |                          VirusTotal                          |                        MalwareBazaar                         | 编号 |
 | :--------: | :-----------------------: | :-----------------------: | :----------------------------------------------------------: | :----------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :--: |
-| 2026/12/27 |      ToDesk1_x64.exe      |   **银狐 (SilverFox)**    | a209c2e92e38ad68d84565431318deae4ef0df58f45b8da71936beb53044d7b9 | f224ec74-e97f-4993-997d-41f2919f3584 | [VirusTotal](https://www.virustotal.com/gui/file/a209c2e92e38ad68d84565431318deae4ef0df58f45b8da71936beb53044d7b9) (22) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/a209c2e92e38ad68d84565431318deae4ef0df58f45b8da71936beb53044d7b9) | 2185 |
-| 2026/12/27 |  Vodka-Continued···.exe   |    **挖矿木马投放器**     | c65ea8be97c1cb76cc71d6990eb84349735e13ed460e36127f2d2718ff7d9a19 | 2d54c9f3-abe6-4d3d-979c-bba9bdb06ec3 | [VirusTotal](https://www.virustotal.com/gui/file/c65ea8be97c1cb76cc71d6990eb84349735e13ed460e36127f2d2718ff7d9a19) (3) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/c65ea8be97c1cb76cc71d6990eb84349735e13ed460e36127f2d2718ff7d9a19) | 2186 |
-| 2026/12/27 |         Main.asi          |    **挖矿木马投放器**     | 15a07aa83014c90a2b8a1d52f9fe51541ff0fb982ee690c85795e5b578de386c | 91c0ded9-17f5-4dab-9f3a-64d25a9dba58 | [VirusTotal](https://www.virustotal.com/gui/file/15a07aa83014c90a2b8a1d52f9fe51541ff0fb982ee690c85795e5b578de386c) (2) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/15a07aa83014c90a2b8a1d52f9fe51541ff0fb982ee690c85795e5b578de386c) | 2187 |
 | 2026/12/27 |        signup.exe         |        **Stealer**        | c1b3b968355edc4521e0d3fa82be1f65a495b556ec73a897999f1fe172facb49 | b7e1c0dc-c507-4a8c-a166-fce0123db67b | [VirusTotal](https://www.virustotal.com/gui/file/c1b3b968355edc4521e0d3fa82be1f65a495b556ec73a897999f1fe172facb49) (19) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/c1b3b968355edc4521e0d3fa82be1f65a495b556ec73a897999f1fe172facb49) | 2188 |
 | 2026/12/28 |    AweSun···ray502.exe    |   **银狐 (SilverFox)**    | db3b8143c2d6d0362ae02a0fb2f0f8dcadd5b230847ff2777e4dc28cac80ec7f | ad21f2fa-7ce1-4de7-a028-ad8f3384a8a0 | [VirusTotal](https://www.virustotal.com/gui/file/db3b8143c2d6d0362ae02a0fb2f0f8dcadd5b230847ff2777e4dc28cac80ec7f) (8) |                              无                              | 2189 |
 | 2026/12/28 |         Setup.exe         |   **银狐 (SilverFox)**    | ca4a059108fbd1cbc9f795981638ee322025d62096e6fcb2379c5f64ddeb0c92 | 7f3f8f6e-09b1-486c-a6ed-39cc7ac56062 | [VirusTotal](https://www.virustotal.com/gui/file/ca4a059108fbd1cbc9f795981638ee322025d62096e6fcb2379c5f64ddeb0c92) (2) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/ca4a059108fbd1cbc9f795981638ee322025d62096e6fcb2379c5f64ddeb0c92) | 2190 |
@@ -100,6 +97,9 @@
 | 2026/12/30 |       injector.dll        | **Steam 窃密 / 后门木马** | 7255b9c6fd0cfb7e17aee025c0d576057b9868c97a9cc7c2b81f603db6c7da2f | f8da026b-413b-48ec-a046-78b0e084ad83 | [VirusTotal](https://www.virustotal.com/gui/file/7255b9c6fd0cfb7e17aee025c0d576057b9868c97a9cc7c2b81f603db6c7da2f) (2) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/7255b9c6fd0cfb7e17aee025c0d576057b9868c97a9cc7c2b81f603db6c7da2f) | 2202 |
 | 2026/12/31 | SogouExplorer···21···.exe |   **银狐 (SilverFox)**    | da44bdfef633089cf48865ea8c10ff986ae5af5ce683e9ea0a16a8ccfbe4abe3 | 12df6e6b-aa15-46fe-b946-6678f408e4de | [VirusTotal](https://www.virustotal.com/gui/file/da44bdfef633089cf48865ea8c10ff986ae5af5ce683e9ea0a16a8ccfbe4abe3) (4) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/da44bdfef633089cf48865ea8c10ff986ae5af5ce683e9ea0a16a8ccfbe4abe3) | 2203 |
 | 2026/12/31 |    x64_2100110000.msi     |   **银狐 (SilverFox)**    | ea3e6ec63587232ea1046c04d956a9ab71ad6a7fa32ae2ed649fb838bc43d581 | 35d3b31e-9cff-4330-b949-e259d80c058e | [VirusTotal](https://www.virustotal.com/gui/file/ea3e6ec63587232ea1046c04d956a9ab71ad6a7fa32ae2ed649fb838bc43d581) (13) | [MalwareBazaar Database](https://bazaar.abuse.ch/sample/ea3e6ec63587232ea1046c04d956a9ab71ad6a7fa32ae2ed649fb838bc43d581) | 2204 |
+|  2027/1/1  |  Soggou_pinying···11.exe  |   **银狐 (SilverFox)**    | 479dfb89db6cc53a313aa4f60ff1fd2975fe3aadcb6323bd55f07067592411ca | 8c4bc0ec-b956-4313-aab1-6dabab0a97b8 | [VirusTotal](https://www.virustotal.com/gui/file/479dfb89db6cc53a313aa4f60ff1fd2975fe3aadcb6323bd55f07067592411ca) (5) |                              无                              | 2205 |
+|  2027/1/1  |   sogiou_piang16.13.exe   |   **银狐 (SilverFox)**    | 78e21c6f9c51b3d33c31e2ce01fff4acf05abfadfa707d88a8abb55f36ba2200 | 8990baf6-dd8a-487f-b755-86c3c9a52ca5 | [VirusTotal](https://www.virustotal.com/gui/file/78e21c6f9c51b3d33c31e2ce01fff4acf05abfadfa707d88a8abb55f36ba2200) (5) |                              无                              | 2206 |
+|  2027/1/1  |   sogou_shurufa_x64.exe   |   **银狐 (SilverFox)**    | b7e602e27a5a85ecb719eb22461f9be2c4dffe2218530a8694dcef718c5fb8c4 | e8153152-6cfd-4604-a87e-d9c106593dd2 | [VirusTotal](https://www.virustotal.com/gui/file/b7e602e27a5a85ecb719eb22461f9be2c4dffe2218530a8694dcef718c5fb8c4) (2) |                              无                              | 2207 |
 |   ——————   |       ————————————        |       ————————————        |             ———————————————————————————————————              |         ————————————————————         |                           ————————                           |                         ————————————                         | ———  |
 
 > [!NOTE]
@@ -114,29 +114,29 @@
 >
 > &emsp;为确保安全，网站地址将用 “hxxps://” 与 “[.]” 进行替换。**切勿尝试访问表格中列出的任何网址**。
 
-|    日期    |                    URL                    |              类别              |                           有效载荷                           |                         URLhaus                          | 编号 |
-| :--------: | :---------------------------------------: | :----------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :--: |
-| 2026/12/28 |         hxxps://ai-yifanyi[.]com          |    **仿冒易翻译、传播病毒**    | hxxps://ai-yifanyi[.]com/generated_pages/moban39/static/download/Setup[.]zip |                            无                            | 1357 |
-| 2026/12/28 |       hxxps://yifanyi-ai[.]com[.]cn       |    **仿冒易翻译、传播病毒**    | hxxps://guanwangxz[.]oss-ap-southeast-3[.]aliyuncs[.]com/%E6%AD%A3%E5%BC%8F%E7%89%88-setup-6[.]1[.]2[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4372428) | 1358 |
-| 2026/12/28 |           hxxps://yfanyi[.]com            |    **仿冒易翻译、传播病毒**    | hxxps://www[.]yfanyi[.]com/downloads/%E6%98%93%E7%BF%BB%E8%AF%91Setup_5[.]2[.]8[.]0[.]zip |                            无                            | 1359 |
-| 2026/12/28 |          hxxps://yifanylgw[.]com          |    **仿冒易翻译、传播病毒**    | hxxps://xiazaiyunjiasu-oss-albcn-aliliyuncs-alyxzfwq[.]top/YiFanYi_Setup[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4372501) | 1360 |
-| 2026/12/28 |       hxxps://workbuddyb[.]com[.]cn       |  **仿冒 WorkBuddy、传播病毒**  |   (随机跳转) hxxps://303web[.]cdn-workbuddy[.]com[.]cn 等    |                            无                            | 1361 |
-| 2026/12/28 | hxxps://303web[.]cdn-workbuddy[.]com[.]cn |  **仿冒 WorkBuddy、传播病毒**  | hxxps://assssqqqs222222233[.]tos-cn-beijing[.]volces[.]com/tianxiasetup[.]zip |                            无                            | 1362 |
-| 2026/12/28 | hxxps://1509web[.]cdn-workbuddy[.]com.cn  |  **仿冒 WorkBuddy、传播病毒**  |  同 1362，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1363 |
-| 2026/12/28 | hxxps://888web[.]cdn-workbuddy[.]com[.]cn |  **仿冒 WorkBuddy、传播病毒**  |  同 1362，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1364 |
-| 2026/12/28 | hxxps://730web[.]cdn-workbuddy[.]com[.]cn |  **仿冒 WorkBuddy、传播病毒**  |  同 1362，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1365 |
-| 2026/12/29 |    hxxps://www[.]xdyx[.]eu[.]cc/dpluck    |        **传播银狐木马**        |                       有，载荷提取失败                       |                            无                            | 1366 |
-| 2026/12/29 |         hxxps://deepseek-bg[.]com         |  **仿冒 DeepSeek、传播病毒**   |             hxxps://www[.]xdyx[.]eu[.]cc/dpluck              | [URLhaus Database](https://urlhaus.abuse.ch/url/4389619) | 1367 |
-| 2026/12/29 |         hxxps://deepseek-gd[.]com         |  **仿冒 DeepSeek、传播病毒**   |                           同 1367                            |                            无                            | 1368 |
-| 2026/12/29 |         hxxps://deepseek-vx[.]com         |  **仿冒 DeepSeek、传播病毒**   |                           同 1367                            |                            无                            | 1369 |
-| 2026/12/29 |         hxxps://deepseekch[.]com          |  **仿冒 DeepSeek、传播病毒**   |                           同 1367                            |                            无                            | 1370 |
-| 2026/12/29 |         hxxps://deepseekch[.]net          |  **仿冒 DeepSeek、传播病毒**   |                           同 1367                            |                            无                            | 1371 |
-| 2026/12/29 |          hxxps://deeepseek[.]org          |  **仿冒 DeepSeek、传播病毒**   |                           同 1367                            |                            无                            | 1372 |
-| 2026/12/29 |      hxxps://deepseek-og[.]com[.]cn       |  **仿冒 DeepSeek、传播病毒**   |         hxxps://yegkjasgjsg[.]club/DeepSeek%20[.]zip         |                            无                            | 1373 |
-| 2026/12/30 |         hxxps://bilibili-cn[.]com         | **传播 Steam 窃密 / 后门木马** | iex ((Invoke-WebRequest 'hxxps://bilibili-cn[.]com/optimizer' -UseBasicParsing).Content) |                            无                            | 1374 |
-| 2026/12/31 |   (回头看) hxxps://browser-sougou[.]im    |  **仿冒搜狗浏览器、传播病毒**  | hxxps://osskksuxcb[.]com/download/SogouExplorer_Setup_x64_2100120000[.]zip |                            无                            | 1375 |
-| 2026/12/31 |          hxxps://app-sogou[.]net          |  **仿冒搜狗浏览器、传播病毒**  | hxxps://dposs88[.]oss-ap-southeast-1[.]aliyuncs[.]com/x64_2100110000[.]zip |                            无                            | 1376 |
-|   ——————   |           ————————————————————            |        ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
+|    日期    |                    URL                     |              类别              |                           有效载荷                           |                         URLhaus                          | 编号 |
+| :--------: | :----------------------------------------: | :----------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :--: |
+| 2026/12/28 | hxxps://730web[.]cdn-workbuddy[.]com[.]cn  |  **仿冒 WorkBuddy、传播病毒**  |  同 1362，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1365 |
+| 2026/12/29 |    hxxps://www[.]xdyx[.]eu[.]cc/dpluck     |        **传播银狐木马**        |                       有，载荷提取失败                       |                            无                            | 1366 |
+| 2026/12/29 |         hxxps://deepseek-bg[.]com          |  **仿冒 DeepSeek、传播病毒**   |             hxxps://www[.]xdyx[.]eu[.]cc/dpluck              | [URLhaus Database](https://urlhaus.abuse.ch/url/4389619) | 1367 |
+| 2026/12/29 |         hxxps://deepseek-gd[.]com          |  **仿冒 DeepSeek、传播病毒**   |                           同 1367                            |                            无                            | 1368 |
+| 2026/12/29 |         hxxps://deepseek-vx[.]com          |  **仿冒 DeepSeek、传播病毒**   |                           同 1367                            |                            无                            | 1369 |
+| 2026/12/29 |          hxxps://deepseekch[.]com          |  **仿冒 DeepSeek、传播病毒**   |                           同 1367                            |                            无                            | 1370 |
+| 2026/12/29 |          hxxps://deepseekch[.]net          |  **仿冒 DeepSeek、传播病毒**   |                           同 1367                            |                            无                            | 1371 |
+| 2026/12/29 |          hxxps://deeepseek[.]org           |  **仿冒 DeepSeek、传播病毒**   |                           同 1367                            |                            无                            | 1372 |
+| 2026/12/29 |       hxxps://deepseek-og[.]com[.]cn       |  **仿冒 DeepSeek、传播病毒**   |         hxxps://yegkjasgjsg[.]club/DeepSeek%20[.]zip         |                            无                            | 1373 |
+| 2026/12/30 |         hxxps://bilibili-cn[.]com          | **传播 Steam 窃密 / 后门木马** | iex ((Invoke-WebRequest 'hxxps://bilibili-cn[.]com/optimizer' -UseBasicParsing).Content) |                            无                            | 1374 |
+| 2026/12/31 |    (回头看) hxxps://browser-sougou[.]im    |  **仿冒搜狗浏览器、传播病毒**  | hxxps://osskksuxcb[.]com/download/SogouExplorer_Setup_x64_2100120000[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4412583) | 1375 |
+| 2026/12/31 |          hxxps://app-sogou[.]net           |  **仿冒搜狗浏览器、传播病毒**  | hxxps://dposs88[.]oss-ap-southeast-1[.]aliyuncs[.]com/x64_2100110000[.]zip |                            无                            | 1376 |
+|  2027/1/1  |          hxxps://sogouintl[.]com           |  **仿冒搜狗输入法、传播病毒**  | hxxps://niuma66[.]oss-accelerate[.]aliyuncs[.]com/sogiou_piang16[.]13[.]zip |                            无                            | 1377 |
+|  2027/1/1  |           hxxps://sogounow[.]com           |  **仿冒搜狗输入法、传播病毒**  |                           同 1377                            |                            无                            | 1378 |
+|  2027/1/1  |          hxxps://sogouhand[.]com           |  **仿冒搜狗输入法、传播病毒**  |                           同 1377                            |                            无                            | 1379 |
+|  2027/1/1  |         hxxps://pc-sougou-cn[.]com         |  **仿冒搜狗输入法、传播病毒**  | hxxps://pleasephone[.]oss-ap-northeast-1[.]aliyuncs[.]com/Soggou_pinying_x64[.]16[.]11[.]zip |                            无                            | 1380 |
+|  2027/1/1  |        hxxps://oz-sogou[.]com[.]cn         |  **仿冒搜狗输入法、传播病毒**  |   (随机跳转) hxxps://2786web[.]shurufa-sogou-apps[.]com 等   |                            无                            | 1381 |
+|  2027/1/1  |     hxxps://sogou-shuruufa[.]com[.]cn      |  **仿冒搜狗输入法、传播病毒**  |                           同 1381                            |                            无                            | 1382 |
+|  2027/1/1  | hxxps://2786web[.]shurufa-sogou-apps[.]com |  **仿冒搜狗输入法、传播病毒**  | 有，载荷提取失败，仅在必应搜索结果中点击该链接时才会跳转至恶意网站 |                            无                            | 1383 |
+|  2027/1/1  | hxxps://993web[.]shurufa-sogou-apps[.]com  |  **仿冒搜狗输入法、传播病毒**  |                           同 1383                            |                            无                            | 1384 |
+|   ——————   |            ————————————————————            |        ———————————————         |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 > [!NOTE]
 >
@@ -166,7 +166,7 @@
 
 &emsp;&emsp;**银狐 IOC 情报合集**
 
-&emsp;&emsp;二期：[**VirusTotal**](https://www.virustotal.com/gui/collection/6fc25ade288a58447f17651afec653585124c91be8d14052200a1074d0cbaa89) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6b336798aa5b4d218cbbe138) (已收录 22 项情报，实时更新)
+&emsp;&emsp;二期：[**VirusTotal**](https://www.virustotal.com/gui/collection/6fc25ade288a58447f17651afec653585124c91be8d14052200a1074d0cbaa89) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6b336798aa5b4d218cbbe138) (已收录 36 项情报，实时更新)
 
 &emsp;&emsp;一期：[**VirusTotal**](https://www.virustotal.com/gui/collection/c4dd0a03e18770678ba094169aa006095d3a0cbda29587567507f8d956db38e1) + [**LevelBlue OTX**](https://otx.alienvault.com/pulse/6a36fe5a3c1568785b59c4d7) (已收录 3,000 项情报)
 

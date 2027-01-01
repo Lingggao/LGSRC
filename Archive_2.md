@@ -1365,6 +1365,14 @@
 | 2026/12/28 |          hxxps://blog-oray[.]com[.]cn           |     **仿冒向日葵、传播病毒**     |                           同 1350                            |                            无                            | 1354 |
 | 2026/12/28 |         (回头看) hxxps://sunlogim[.]com         |     **仿冒向日葵、传播病毒**     |  hxxps://pcdanbbc[.]appdlhub[.]workers[.]dev/sunlogim[.]zip  | [URLhaus Database](https://urlhaus.abuse.ch/url/4364774) | 1355 |
 | 2026/12/28 |       (回头看) hxxps://app-yifanyi[.]com        |     **仿冒易翻译、传播病毒**     | hxxps://app-yifanyi[.]com/generated_pages/moban30/static/download/Setup[.]zip |                            无                            | 1356 |
+| 2026/12/28 |            hxxps://ai-yifanyi[.]com             |     **仿冒易翻译、传播病毒**     | hxxps://ai-yifanyi[.]com/generated_pages/moban39/static/download/Setup[.]zip |                            无                            | 1357 |
+| 2026/12/28 |          hxxps://yifanyi-ai[.]com[.]cn          |     **仿冒易翻译、传播病毒**     | hxxps://guanwangxz[.]oss-ap-southeast-3[.]aliyuncs[.]com/%E6%AD%A3%E5%BC%8F%E7%89%88-setup-6[.]1[.]2[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4372428) | 1358 |
+| 2026/12/28 |              hxxps://yfanyi[.]com               |     **仿冒易翻译、传播病毒**     | hxxps://www[.]yfanyi[.]com/downloads/%E6%98%93%E7%BF%BB%E8%AF%91Setup_5[.]2[.]8[.]0[.]zip |                            无                            | 1359 |
+| 2026/12/28 |             hxxps://yifanylgw[.]com             |     **仿冒易翻译、传播病毒**     | hxxps://xiazaiyunjiasu-oss-albcn-aliliyuncs-alyxzfwq[.]top/YiFanYi_Setup[.]zip | [URLhaus Database](https://urlhaus.abuse.ch/url/4372501) | 1360 |
+| 2026/12/28 |          hxxps://workbuddyb[.]com[.]cn          |   **仿冒 WorkBuddy、传播病毒**   |   (随机跳转) hxxps://303web[.]cdn-workbuddy[.]com[.]cn 等    |                            无                            | 1361 |
+| 2026/12/28 |    hxxps://303web[.]cdn-workbuddy[.]com[.]cn    |   **仿冒 WorkBuddy、传播病毒**   | hxxps://assssqqqs222222233[.]tos-cn-beijing[.]volces[.]com/tianxiasetup[.]zip |                            无                            | 1362 |
+| 2026/12/28 |    hxxps://1509web[.]cdn-workbuddy[.]com.cn     |   **仿冒 WorkBuddy、传播病毒**   |  同 1362，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1363 |
+| 2026/12/28 |    hxxps://888web[.]cdn-workbuddy[.]com[.]cn    |   **仿冒 WorkBuddy、传播病毒**   |  同 1362，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1364 |
 |   ——————   |              ————————————————————               |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
