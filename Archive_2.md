@@ -1373,6 +1373,9 @@
 | 2026/12/28 |    hxxps://303web[.]cdn-workbuddy[.]com[.]cn    |   **仿冒 WorkBuddy、传播病毒**   | hxxps://assssqqqs222222233[.]tos-cn-beijing[.]volces[.]com/tianxiasetup[.]zip |                            无                            | 1362 |
 | 2026/12/28 |    hxxps://1509web[.]cdn-workbuddy[.]com.cn     |   **仿冒 WorkBuddy、传播病毒**   |  同 1362，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1363 |
 | 2026/12/28 |    hxxps://888web[.]cdn-workbuddy[.]com[.]cn    |   **仿冒 WorkBuddy、传播病毒**   |  同 1362，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1364 |
+| 2026/12/28 |    hxxps://730web[.]cdn-workbuddy[.]com[.]cn    |   **仿冒 WorkBuddy、传播病毒**   |  同 1362，仅在必应搜索结果中点击该链接时才会跳转至恶意网站   |                            无                            | 1365 |
+| 2026/12/29 |       hxxps://www[.]xdyx[.]eu[.]cc/dpluck       |         **传播银狐木马**         |                       有，载荷提取失败                       |                            无                            | 1366 |
+| 2026/12/29 |            hxxps://deepseek-bg[.]com            |   **仿冒 DeepSeek、传播病毒**    |             hxxps://www[.]xdyx[.]eu[.]cc/dpluck              | [URLhaus Database](https://urlhaus.abuse.ch/url/4389619) | 1367 |
 |   ——————   |              ————————————————————               |         ———————————————          |                ——————————————————————————————                |                        ——————————                        | ———  |
 
 ---
